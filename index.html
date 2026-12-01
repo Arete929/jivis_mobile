@@ -941,6 +941,7 @@ textarea.pgli{resize:vertical;min-height:64px}
 .wzrow{all:unset;box-sizing:border-box;display:flex;align-items:flex-start;gap:10px;width:100%;padding:11px 12px;border-top:1px solid var(--line);cursor:pointer}
 .wzrow:first-child{border-top:0}.wzrow span{width:44px;flex:none;color:var(--dim);font-weight:700;font-size:13px;padding-top:1px}.wzrow b{flex:1;font-size:15px;word-break:keep-all}.wzrow i{font-style:normal;color:var(--dim)}
 .attdel.attfix{margin-left:auto;color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}.attfix+.attdel{margin-left:0}
+.attsms{margin:8px 0;padding:12px 14px}.attsms b{display:block;font-size:15px}.attsms p{margin:4px 0 10px;font-size:13px;color:var(--dim)}.attsms .mlrow{gap:8px}
 </style>
 </head>
 <body>
@@ -953,8 +954,8 @@ textarea.pgli{resize:vertical;min-height:64px}
 
 <script>
 /* ══════════════════════════════════════════════════════════
-   지비스 모바일 | @version 2.19.2
-   수정요약: v2.19.2 새 출결 «언제인가요?» 에 오늘 기준 이번 주 월~금을 모두(오늘 표시) / v2.19.1 예시 문구를 생리통·체험학습·병원진료·전일 병원진료 후 증상 지속으로 인해 가정에서 휴식을 취함 넷으로(폰마다 한 번 바꿔 허브로 맞춤) / v2.19.0 ① 새 출결 적기를 질문 창으로 — 명단 → 날짜 → 어떤 출결(유형 인정·질병·미인정·기타 → 구분 결석·지각·조퇴·결과) → 교시(지각 «몇 교시에 왔나요?»·조퇴 «몇 교시에 나갔나요?», +정문) → 신청사유(내 문구) → 확인, 출결 줄마다 «고치기»(같은 창, 다리 att-edit) ② 하단 메뉴를 옆으로 밀어 숨은 메뉴까지(«더보기» 는 오른쪽 붙박이) / v2.18.2 출결 학생 표시를 «3213 윤라현»(학번 먼저) 꼴로 — 홈·출결 화면 오늘 출결, 출결 목록, 증빙 붙일 줄 고르기 / v2.18.1 차시 목록 — 저장 중엔 위로·아래로·지우기·저장 단추를 막아 두 번 눌러 두 칸 옮겨지던 것 막음 / v2.18.0 체육수업진도 «차시 목록» — 폰에서 차시·수행평가·종목을 넣고 고친다(유형·주제·내용, 위로/아래로, 지우기는 두 번 눌러서). 폰 안 체육수업진도를 1.67.0 → 1.77.0 으로(웹앱과 같은 계산, 전환기보드 가져오기 포함). / v2.17.0 학급 시간표의 바뀐 수업(교체·보강)을 칸 테두리·배경(주황)으로 구분 — 바뀐 과목·교사를 맞바꿈 아이콘과 함께 한 줄로 강조, 원래 과목·교사는 아래 흐린 회색(다리 1.15.1 이 이번 주 실제 시간표를 줌). / v2.16.1 다크 테마에서 입력칸(문자 문구 작성 등) 글자가 검정이라 안 보이던 것 — 입력칸 글자색을 테마색으로, 안내 글자(placeholder)도 보이게. / v2.16.0 넓은 화면(폴드를 펼침·태블릿)의 왼쪽 사이드바에 «더보기» 에 숨어 있던 화면도 모두 펼쳐 보임(좁은 화면은 전처럼 4칸 + 더보기). / v2.15.2 학년 일정 고치기에서 날짜도 바꾼다(날짜 칸 — 바꾸면 그 날짜로 옮기고 확인 체크도 함께). / v2.15.1 학년 일정(학년부 일지) 한 건의 구분·내용·세부사항 고치기 — 일정 줄의 ✏️(허브 1.8.1 · 일지 다리 1.9.0). / v2.15.0 학생기록 — 폰에서 PC 지비스와 같은 학생기록(구글 시트)을 보고·적고·고치고·지운다(반 칩·카테고리 칩·학생 칩, 지우기는 확인 상자, 폴드 펼침은 왼쪽 명단·오른쪽 기록). 허브 op 'rec'(허브 1.8.0). / v2.14.1 학년 시간표 — 처음 열 때 고른 칸이 모든 반 빈 시간이면 가까운 수업 시간으로. / v2.14.0 «체육수업진도» 를 폰 모양으로 — 이번 주·다음 주를 넘겨 가며 표로 보고, 칸을 누르면 수업 메모·차시 배정을 폰에서 바로 한다(계산·저장은 숨겨 둔 진도 웹앱이 한다. 원본 화면은 단추로). «내 시간표» 의 이번 주를 홈의 «오늘 수업» 과 같은 자료(체육수업진도 — 수업이동·보강·대여·학사일정 반영)로 그린다. 컴시간 원본은 단추로 바꿔 볼 수 있다. / v2.13.0 시간표에 «학년 시간표» 탭 — 학년을 고르고 요일×교시 칸을 누르면 그 시간에 그 학년 모든 반의 과목·교과교사가 나온다(학급 시간표와 같은 자료). / v2.12.0 폰에 든 체육수업진도 앱을 1.65.2 → 1.67.0 으로 갈아 끼움(순연·보강 계산이 웹 진도앱과 같아진다). 허브도 calbak 묶음을 받는다. / v2.11.1 보강(진도앱 kind 'cover')을 «대여 · 내어줌» 으로 잘못 보이던 것 — «보강 + 어느 반» 으로 따로 보인다. / v2.11.0 폰에서 학년 일정(학년부 일지) 넣기·지우기 — 허브 op 'plan'(cats·add·del). 지우기는 두 번 눌러야 하고, 시트와 개수가 다르면 건드리지 않는다. / v2.10.2 PC 에서 붙인 증빙이 폰에 늦게 보이던 것 — 목록을 1분만 묵혀 두고 허브도 폴더를 새로 읽게 했다. / v2.10.1 증빙을 받다 늦어지면 한 번 더 해 보고, 그래도 안 되면 «못 받았습니다 — 다시 눌러 보세요» 를 보인다(«받는 중…» 에서 멈추던 것 고침). 기다리는 시간도 넉넉히(미리보기 90초·올리기 3분). / v2.10.0 줄을 못 찾은 증빙을 폰에서 «줄에 붙이기»(허브가 제 이름으로 다시 저장, 큰 것은 줄여서, 옛것은 휴지통). / v2.9.0 폰에서 증빙 올리기(＋ 증빙 — 사진 고르기·찍기·붙여넣기, 1600px JPEG 으로 줄여 보냄) · 큰 사진은 미리보기로 바로 보기 · 줄을 못 찾은 증빙 모아 보기. / v2.8.0 폴드6 — 펼치면 출결이 두 칸(왼쪽 오늘·적기 / 오른쪽 달 목록), 접으면 한 줄. 접었다 펴면 스스로 다시 짜인다. / v2.7.0 출결 증빙서류를 폰에서 바로 봄 — 줄의 «증빙» 단추 → 사진 보기(확대·여러 장 넘기기). PC 가 드라이브에 올린 것을 허브가 대신 읽어 온다. / v2.6.0 홈 오늘 수업에서 수업 메모 쓰기·고치기(웹앱 saveMemo — 진도앱 날짜별 조회와 같은 자료, 저장시각 표시, 저장 실패는 알림). / v2.5.1 홈 오늘 수업에 수업 대여(빌려옴·내어줌)·학사일정 활동 시간(영어듣기평가)·수업이동·밀림 표시. / v2.5.0 홈 — 오늘 수업에 차시 내용·메모(체육수업진도 웹앱을 숨겨서 미리 띄워 계산), 오늘 급식 전체 메뉴+여중/여고 단추, 오늘 출결 먼저(없으면 «모두 왔어요», 출결 화면 맨 위에도). / v2.4.0 반응형 — 폴드 접음(좁은 겉화면)·펼침(넓은 안화면)·태블릿: 640px 이상이면 메뉴가 왼쪽 세로 띠, 홈 카드 두 줄(800px~), 더보기는 가운데 창, 시간표 웹앱도 띠 옆에 맞춰 자리잡고 접었다 펴면 바로 다시 맞춤. / v2.3.0 시간표(체육수업진도)에 확대·축소 + 가로 맞춤·세로 맞춤 단추. / v2.2.0 «시간표» 가 체육수업진도 웹앱(v1.65.2) 그대로 — 시간표·계획 / 날짜별 조회 / 진도표, 편집·저장까지(허브 경유, jd/ 폴더). 컴시간 «내 시간표»·«학급 시간표» 는 같은 화면의 다른 칸으로. / v2.1.0 학사일정에 학년부 일지(학년 일정) 함께 보기 — 학년 켜기·구분 고르기, 홈 «앞으로 7일» 에도. / v2.0.0 «전부» — 혜원이지 모바일의 화면(시간표·급식·학사일정·주간업무·출결·문자 문구·바로가기)을 지비스 전용으로 옮기고 홈을 새로 짬.
+   지비스 모바일 | @version 2.20.0
+   수정요약: v2.20.0 문자 문구 — 처음 대상이 «학부모», 학생용 예시 문구를 모두 학부모용으로 옮김(폰마다 한 번) · 새 출결을 저장하면 «학부모님께 문자도 보낼까요?» → 그 학생·학부모 번호·맞는 문구로 문자 문구 화면을 연다 / v2.19.2 새 출결 «언제인가요?» 에 오늘 기준 이번 주 월~금을 모두(오늘 표시) / v2.19.1 예시 문구를 생리통·체험학습·병원진료·전일 병원진료 후 증상 지속으로 인해 가정에서 휴식을 취함 넷으로(폰마다 한 번 바꿔 허브로 맞춤) / v2.19.0 ① 새 출결 적기를 질문 창으로 — 명단 → 날짜 → 어떤 출결(유형 인정·질병·미인정·기타 → 구분 결석·지각·조퇴·결과) → 교시(지각 «몇 교시에 왔나요?»·조퇴 «몇 교시에 나갔나요?», +정문) → 신청사유(내 문구) → 확인, 출결 줄마다 «고치기»(같은 창, 다리 att-edit) ② 하단 메뉴를 옆으로 밀어 숨은 메뉴까지(«더보기» 는 오른쪽 붙박이) / v2.18.2 출결 학생 표시를 «3213 윤라현»(학번 먼저) 꼴로 — 홈·출결 화면 오늘 출결, 출결 목록, 증빙 붙일 줄 고르기 / v2.18.1 차시 목록 — 저장 중엔 위로·아래로·지우기·저장 단추를 막아 두 번 눌러 두 칸 옮겨지던 것 막음 / v2.18.0 체육수업진도 «차시 목록» — 폰에서 차시·수행평가·종목을 넣고 고친다(유형·주제·내용, 위로/아래로, 지우기는 두 번 눌러서). 폰 안 체육수업진도를 1.67.0 → 1.77.0 으로(웹앱과 같은 계산, 전환기보드 가져오기 포함). / v2.17.0 학급 시간표의 바뀐 수업(교체·보강)을 칸 테두리·배경(주황)으로 구분 — 바뀐 과목·교사를 맞바꿈 아이콘과 함께 한 줄로 강조, 원래 과목·교사는 아래 흐린 회색(다리 1.15.1 이 이번 주 실제 시간표를 줌). / v2.16.1 다크 테마에서 입력칸(문자 문구 작성 등) 글자가 검정이라 안 보이던 것 — 입력칸 글자색을 테마색으로, 안내 글자(placeholder)도 보이게. / v2.16.0 넓은 화면(폴드를 펼침·태블릿)의 왼쪽 사이드바에 «더보기» 에 숨어 있던 화면도 모두 펼쳐 보임(좁은 화면은 전처럼 4칸 + 더보기). / v2.15.2 학년 일정 고치기에서 날짜도 바꾼다(날짜 칸 — 바꾸면 그 날짜로 옮기고 확인 체크도 함께). / v2.15.1 학년 일정(학년부 일지) 한 건의 구분·내용·세부사항 고치기 — 일정 줄의 ✏️(허브 1.8.1 · 일지 다리 1.9.0). / v2.15.0 학생기록 — 폰에서 PC 지비스와 같은 학생기록(구글 시트)을 보고·적고·고치고·지운다(반 칩·카테고리 칩·학생 칩, 지우기는 확인 상자, 폴드 펼침은 왼쪽 명단·오른쪽 기록). 허브 op 'rec'(허브 1.8.0). / v2.14.1 학년 시간표 — 처음 열 때 고른 칸이 모든 반 빈 시간이면 가까운 수업 시간으로. / v2.14.0 «체육수업진도» 를 폰 모양으로 — 이번 주·다음 주를 넘겨 가며 표로 보고, 칸을 누르면 수업 메모·차시 배정을 폰에서 바로 한다(계산·저장은 숨겨 둔 진도 웹앱이 한다. 원본 화면은 단추로). «내 시간표» 의 이번 주를 홈의 «오늘 수업» 과 같은 자료(체육수업진도 — 수업이동·보강·대여·학사일정 반영)로 그린다. 컴시간 원본은 단추로 바꿔 볼 수 있다. / v2.13.0 시간표에 «학년 시간표» 탭 — 학년을 고르고 요일×교시 칸을 누르면 그 시간에 그 학년 모든 반의 과목·교과교사가 나온다(학급 시간표와 같은 자료). / v2.12.0 폰에 든 체육수업진도 앱을 1.65.2 → 1.67.0 으로 갈아 끼움(순연·보강 계산이 웹 진도앱과 같아진다). 허브도 calbak 묶음을 받는다. / v2.11.1 보강(진도앱 kind 'cover')을 «대여 · 내어줌» 으로 잘못 보이던 것 — «보강 + 어느 반» 으로 따로 보인다. / v2.11.0 폰에서 학년 일정(학년부 일지) 넣기·지우기 — 허브 op 'plan'(cats·add·del). 지우기는 두 번 눌러야 하고, 시트와 개수가 다르면 건드리지 않는다. / v2.10.2 PC 에서 붙인 증빙이 폰에 늦게 보이던 것 — 목록을 1분만 묵혀 두고 허브도 폴더를 새로 읽게 했다. / v2.10.1 증빙을 받다 늦어지면 한 번 더 해 보고, 그래도 안 되면 «못 받았습니다 — 다시 눌러 보세요» 를 보인다(«받는 중…» 에서 멈추던 것 고침). 기다리는 시간도 넉넉히(미리보기 90초·올리기 3분). / v2.10.0 줄을 못 찾은 증빙을 폰에서 «줄에 붙이기»(허브가 제 이름으로 다시 저장, 큰 것은 줄여서, 옛것은 휴지통). / v2.9.0 폰에서 증빙 올리기(＋ 증빙 — 사진 고르기·찍기·붙여넣기, 1600px JPEG 으로 줄여 보냄) · 큰 사진은 미리보기로 바로 보기 · 줄을 못 찾은 증빙 모아 보기. / v2.8.0 폴드6 — 펼치면 출결이 두 칸(왼쪽 오늘·적기 / 오른쪽 달 목록), 접으면 한 줄. 접었다 펴면 스스로 다시 짜인다. / v2.7.0 출결 증빙서류를 폰에서 바로 봄 — 줄의 «증빙» 단추 → 사진 보기(확대·여러 장 넘기기). PC 가 드라이브에 올린 것을 허브가 대신 읽어 온다. / v2.6.0 홈 오늘 수업에서 수업 메모 쓰기·고치기(웹앱 saveMemo — 진도앱 날짜별 조회와 같은 자료, 저장시각 표시, 저장 실패는 알림). / v2.5.1 홈 오늘 수업에 수업 대여(빌려옴·내어줌)·학사일정 활동 시간(영어듣기평가)·수업이동·밀림 표시. / v2.5.0 홈 — 오늘 수업에 차시 내용·메모(체육수업진도 웹앱을 숨겨서 미리 띄워 계산), 오늘 급식 전체 메뉴+여중/여고 단추, 오늘 출결 먼저(없으면 «모두 왔어요», 출결 화면 맨 위에도). / v2.4.0 반응형 — 폴드 접음(좁은 겉화면)·펼침(넓은 안화면)·태블릿: 640px 이상이면 메뉴가 왼쪽 세로 띠, 홈 카드 두 줄(800px~), 더보기는 가운데 창, 시간표 웹앱도 띠 옆에 맞춰 자리잡고 접었다 펴면 바로 다시 맞춤. / v2.3.0 시간표(체육수업진도)에 확대·축소 + 가로 맞춤·세로 맞춤 단추. / v2.2.0 «시간표» 가 체육수업진도 웹앱(v1.65.2) 그대로 — 시간표·계획 / 날짜별 조회 / 진도표, 편집·저장까지(허브 경유, jd/ 폴더). 컴시간 «내 시간표»·«학급 시간표» 는 같은 화면의 다른 칸으로. / v2.1.0 학사일정에 학년부 일지(학년 일정) 함께 보기 — 학년 켜기·구분 고르기, 홈 «앞으로 7일» 에도. / v2.0.0 «전부» — 혜원이지 모바일의 화면(시간표·급식·학사일정·주간업무·출결·문자 문구·바로가기)을 지비스 전용으로 옮기고 홈을 새로 짬.
      ★ 허브 연결(기기 열쇠) · 앱 잠금(지문/숫자 6자리) · 하단 메뉴 4칸+더보기(끌어서 바꾸기) · 이 폰에서 모두 지우기.
      ★ 바깥 글꼴 요청 없음 · 칩·버튼 44px · 선 아이콘만 · 점검(2026-10-13) 지적 사항 반영.
    v1.0.1 점검 반영(어두운 화면 정답·오답 글자 대비, 짝맞추기 단추 이름). v1.0.0 첫 판 — 이름 외우기.
@@ -964,7 +965,7 @@ textarea.pgli{resize:vertical;min-height:64px}
    ★ 드롭다운(select)·alert/confirm/prompt 는 쓰지 않는다 — 칩·단추·화면 안 안내로 한다.
    ══════════════════════════════════════════════════════════ */
 
-var VERSION = '2.19.2';
+var VERSION = '2.20.0';
 /* 학급 시간표 «바뀐 수업» 아이콘(맞바꿈 화살표, 32px PNG — 선생님이 고른 그림) */
 var CHG_ICON = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFZUlEQVR42sVXXWxUVRD+Zs7Zbrfd3dpCaaFUxSAmJIYS/gqtrD6IthhCIoutCZiUCD74IEaSqsi6kQAtGkx80SCEqImU9clAeSK6/eNHVuCFKIFIEKGFFrpd6HbZe8/4sFv6D6UoTDK5Nze55/vONzNn5gD/mwUYAOMxGREBRMDjIEHp53QAU1Mk/OoRYQeYACCj6NnC6rruguqdXUB+OQGAz6dH+0NPDMiv4LtGIz67jqtVHr8VOnhm9vTSZTnFpSVos5ONHQd2VVJTuEV8Po1w2Hr4+KZ1Hs0ZgHY//8KcHS1m5TFJVB4RKayq7wHyy4lGKqEnEF8RTF+A/GlPw7YBkQElFLMQ2+ZWdC7EkElCwzZm3vpNngjQ2L5/5wglaPyq+xVCIZtnvFozY8XaPZNmzYZJmrupPkQfKwlv8TPIysuDnTRgzQYMjnyzM9beUL+cqLNZlqZI6PHj+xEKhZA9Y9aa2a9XQ2cgYVtjKkgmATYWQMwwtjCDzLwNmzwR4FB7Q/1yCoebBQEeN4HZfr8AADsdlpUwsPpYwxg1noOAiIaQOAm7sePnfS9JPBh54ENCDIiIQZza3Vg+PDT9JAhIzl1X686cU7aZANH3TbpAKsnOhkKUWkhkwvVjDJRTSfRqB+x47NL9qoBAJAiSAMBPnBKLWDEIBhZExJaxQ8A0WAWxDTI8yor+cz0j8tXHbckzoS0IjJ0DTERGRDzO0vXf6UyH83bkyBrE/uhKdHf32hbY5QWLrcYsVrsPMFbqPQXOVvTKdX1i10etvcf2VBJRjwSDRKOCMxsxxuNa8FZj2eYvy7suXMCp2qoVcuf8QSpYtDB34ct7c4qfKjJJmwZKmQQQELNIvNdRvHR5Vt7MmUj2WnB6dRq8trX36N5KYu4RYxiAGQ0cADyu0ppm34/t4j8t8bk7j1kqd8ErTATiu5yfGOaTAUxNPb1vztneLCuaxVrRJMkXD1yTrMU1LQA8qfUDd5OfhzSS/p0vqjm8aOP28pyiAisRg8NYSWXfPJtnRCaJkUIAeWn2g72TmK4yUafKfa6LtcN2epCMXuno33kFMcfEfMJA0Aw/ipn4swHw97eX5RRNsRI9lnZkabjzC1C8dutuysxKwhga3HZFRJRDSfTy31dunvhlnbnWepxu33CS0urmpag68UVta/y3faOC9y9CRCQi4nGVrmtctHFbeU7RFOtOzNakFCAAa0BlAhgj50kB8R6gKfj2oXjbt6/BPWuye/6y761EItF3dPcaIoqJbBkBnlIgECAJBr1Zi2sOLXxvW9kQ8DRFYwnsmLlHySlbabAzJy8rDoB6z3fe+vVcRX9vEBEaDTyVA8GgcZS88em8d7eV5UyfcmcI+KAGQ6xoLIcCQcDG2AYAVu3frxAQRkA43S3HJK8BQLmyn3TnF8BOgMD8sKNCqm+sJjOeP1gA6jvTtPXUnroeEBysyMjw01YEYsw9HBAx6eUezJgQIOo9f6q9oa7i5Nf1PWDwEBICkCY43GwcbrZH80wvLO1kiNX3wCOeBoJGfD5NTeG29oYdFRHQ4XnvbPIyyBjLsHIw4jduIHr5LybtwGjqKAerznNncfvinz8AQHD1anrQERpIkbBEcpcUVn14eP6GTV6TNEa7GJdaW/h0cH0dsnN+B4wCzKD4kgBM6O64COvi8f6xbWI55PPpVBrlLimsqo9WHhFZeVQSJXWtRrtLfHyPYZSGb2j8IRhk4bB1Nxz7t1dEbPvwkg9qvdqVDcvuy/P5fDrscinE4/aIlcJTBAjZ/839YrAS1Z93FlbXR5ExbRYN3PkehflVulkXpq9ZE5L4YY0Hz5aP66bL/6fs/wLNg4T9objaQAAAAABJRU5ErkJggg==';
 /* ── 테마 — auto · light · dark. 고른 것은 이 폰에만 기억한다 ── */
@@ -3000,6 +3001,7 @@ function attFormHtml() {
   var f = ATT.form;
   if (!f || f.wz) {   // v2.19.0 질문 창 — 단추는 그대로 두고 창을 위에 띄운다
     var last = !f && ATT.last ? '<div class="att-ok">✓ ' + esc(ATT.last.text) + '<button type="button" class="btn ghost sm" data-attundo="1">방금 넣은 것 취소</button></div>' : '';
+    if (!f && ATT.last && ATT.last.ask) last += attSmsAskHtml(ATT.last);
     if (f && !ATT.roster) attLoadRoster();
     return last + (!f && ATT.msg ? '<div class="atwarn">' + esc(ATT.msg) + '</div>' : '') + '<button type="button" class="btn att-new" data-attnew="1">＋ 새 출결 적기</button>' + (f ? wzHtml() : '');
   }
@@ -3113,7 +3115,7 @@ function attSave() {
     + '&type=' + encodeURIComponent(f.type) + '&reason=' + encodeURIComponent(f.reason.trim())).then(function (r) {
     ATT.busy = false;
     if (r.ok) {
-      ATT.last = { row: r.row, id: f.id, date: f.date, type: f.type, reason: f.reason.trim(), text: f.name + ' ' + attFmtMD(f.date) + ' ' + f.type + ' — 저장했습니다' };
+      ATT.last = { row: r.row, id: f.id, name: f.name, date: f.date, type: f.type, reason: f.reason.trim(), ask: true, text: f.name + ' ' + attFmtMD(f.date) + ' ' + f.type + ' — 저장했습니다' };
       ATT.form = null; attLoadList();
     } else ATT.msg = r.msg || '저장하지 못했습니다';
     attRedraw();
@@ -3129,6 +3131,35 @@ function attDel(i) {
     else ATT.msg = (r.msg || '지우지 못했습니다');
     attRedraw();
   }).catch(function (e) { ATT.busy = false; ATT.delAsk = -1; ATT.msg = '못 보냈습니다 — ' + ((e && e.message) || e); attRedraw(); });
+}
+/* v2.20.0 — 새 출결을 저장한 뒤 «학부모님께 문자도 보낼까요?» (2026-12-01 사용자 지정) */
+function attSmsAskHtml(l) {
+  smsLoad(); var t = smsPickFor(l.type, l.reason);
+  return '<div class="card attsms"><b>' + esc(l.name) + ' 학부모님께 문자도 보낼까요?</b>'
+    + '<p>' + (t ? '«' + esc(t.title) + '» 문구가 골라진 채 문자 문구 화면이 열립니다. 보내기 전에 고칠 수 있어요.' : '문자 문구 화면이 이 학생으로 열립니다.') + '</p>'
+    + '<div class="mlrow"><button type="button" class="btn sm" data-attsms="1">' + lineIc('sms') + ' 문자 문구 열기</button><button type="button" class="btn ghost sm" data-attsmsx="1">아니요</button></div></div>';
+}
+/* 출결 유형·사유에 맞는 학부모 문구 — 생리통이면 «생리통…», 이름이 유형과 같으면 그것, 아니면 결석·지각·조퇴가 같은 것, 없으면 첫 문구 */
+function smsPickFor(type, reason) {
+  var ts = SMS.tpls.filter(function (t) { return t.cat === '학부모'; }), best = ts[0] || null, top = 0;
+  var kind = (String(type || '').match(/결석|지각|조퇴|결과/) || [''])[0], pre = (String(type || '').match(/^(질병|인정|미인정|기타)/) || ['', ''])[1];
+  ts.forEach(function (t) {
+    var ti = String(t.title || ''), sc = 0;
+    if (/생리통/.test(reason || '') && /생리통/.test(ti)) sc += 20;
+    if (ti === type) sc += 10;
+    if (kind && ti.indexOf(kind) >= 0) sc += 3;
+    if (pre && ti.indexOf(pre) >= 0) sc += 1;
+    if (sc > top) { top = sc; best = t; }
+  });
+  return best;
+}
+function attSmsGo() {
+  var l = ATT.last; if (!l) return;
+  smsLoad(); var t = smsPickFor(l.type, l.reason);
+  l.ask = false;
+  SMS.tab = 'tpl'; SMS.target = '학부모'; SMS.who = l.id; SMS.dateFor = l.date; SMS.tag = t ? t.id : ''; SMS.draftFor = '';
+  SMS.msg = ''; SMS.note = ''; SMS.confirm = ''; SMS.num = '';
+  go('sms'); window.scrollTo(0, 0);
 }
 function attUndo() {
   var l = ATT.last; if (!l || ATT.busy) return;
@@ -3450,15 +3481,15 @@ function evWire() {
      담임 확인을 거쳐 «우리 반 것» 만 화면을 연 동안 메모리로 불러온다(폰 저장소에 안 남긴다).
    ★ 문자를 앱이 대신 보내지 않는다. 문자 앱을 «문구가 채워진 채» 열어 줄 뿐이고, 보내기는 선생님이 누른다. 한 사람씩 보낸다.
    ★ 주소: 안드로이드 sms:번호?body=…  /  아이폰 sms:번호&body=… */
-var SMS = { consLoaded: false, consBusy: false, consErr: '', sheetUrl: '', target: '학생', tag: '', draft: '', draftTitle: '', draftFor: '', note: '', tmpCon: null, tmpTel: '', tab: 'tpl', cat: '전체', tpls: null, cons: null, sel: '', who: '', num: '', body: '', edit: null, cedit: null, q: '', confirm: '', msg: '', paste: null };
+var SMS = { consLoaded: false, consBusy: false, consErr: '', sheetUrl: '', target: '학부모', dateFor: '', tag: '', draft: '', draftTitle: '', draftFor: '', note: '', tmpCon: null, tmpTel: '', tab: 'tpl', cat: '전체', tpls: null, cons: null, sel: '', who: '', num: '', body: '', edit: null, cedit: null, q: '', confirm: '', msg: '', paste: null };
 var SHEET_IC = 'data:image/png;base64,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';   // 표준 시트 아이콘(gas-sheet-shortcut) — 앱마다 같은 그림
 var SMS_DEFAULT = [
-  { id: 's1', title: '생리통결석', cat: '학생', body: '{이름}아, 안녕하세요. 알겠습니다.\n출결신고서비스 부탁드리겠습니다.\n사유는 극심한 생리통 증상으로 가정에서 휴식을 취함으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
-  { id: 's2', title: '질병지각', cat: '학생', body: '{이름}아, 안녕하세요. 질병지각 확인했습니다.\n사유는 질병(몸이 좋지 않음)으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
-  { id: 's3', title: '병조퇴', cat: '학생', body: '{이름}아, 안녕하세요. 조퇴 확인했습니다.\n사유는 질병으로 귀가하여 휴식을 취함으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
-  { id: 's4', title: '전화부탁', cat: '학생', body: '{이름}아, 안녕하세요. {반} 담임 {선생님}입니다.\n확인할 것이 있어요. 시간 될 때 전화 부탁드립니다.' },
-  { id: 's5', title: '질병결석', cat: '학생', body: '{이름}아, 안녕하세요. 알겠습니다.\n출결신고서비스 부탁드리겠습니다.\n사유는 질병(몸이 좋지 않아 가정에서 휴식)으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
-  { id: 'p1', title: '질병결석', cat: '학부모', body: '{성명} 학생 어머님, 안녕하세요. {반} 담임 {선생님}입니다.\n오늘({날짜}) {이름}이가 몸이 좋지 않아 결석했음을 확인했습니다.\n출결신고서비스로 신청해 주시면 바로 확인하겠습니다.' },
+  { id: 's1', title: '생리통결석', cat: '학부모', body: '{이름}아, 안녕하세요. 알겠습니다.\n출결신고서비스 부탁드리겠습니다.\n사유는 극심한 생리통 증상으로 가정에서 휴식을 취함으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
+  { id: 's2', title: '질병지각', cat: '학부모', body: '{이름}아, 안녕하세요. 질병지각 확인했습니다.\n사유는 질병(몸이 좋지 않음)으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
+  { id: 's3', title: '병조퇴', cat: '학부모', body: '{이름}아, 안녕하세요. 조퇴 확인했습니다.\n사유는 질병으로 귀가하여 휴식을 취함으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
+  { id: 's4', title: '전화부탁', cat: '학부모', body: '{이름}아, 안녕하세요. {반} 담임 {선생님}입니다.\n확인할 것이 있어요. 시간 될 때 전화 부탁드립니다.' },
+  { id: 's5', title: '질병결석', cat: '학부모', body: '{이름}아, 안녕하세요. 알겠습니다.\n출결신고서비스 부탁드리겠습니다.\n사유는 질병(몸이 좋지 않아 가정에서 휴식)으로 부탁드립니다.\n출결신고서비스 하시고 연락주시면 바로 확인하겠습니다.' },
+  { id: 'p1', title: '질병결석 2', cat: '학부모', body: '{성명} 학생 어머님, 안녕하세요. {반} 담임 {선생님}입니다.\n오늘({날짜}) {이름}이가 몸이 좋지 않아 결석했음을 확인했습니다.\n출결신고서비스로 신청해 주시면 바로 확인하겠습니다.' },
   { id: 'p2', title: '조퇴 안내', cat: '학부모', body: '{성명} 학생 어머님, 안녕하세요. {반} 담임 {선생님}입니다.\n오늘({날짜}) {이름}이가 몸이 좋지 않아 조퇴했음을 알려 드립니다.\n귀가 후 상태를 살펴 주시면 감사하겠습니다.' },
   { id: 'p3', title: '결석 확인', cat: '학부모', body: '{성명} 학생이 오늘({날짜}) 등교하지 않아 연락드립니다.\n사유를 알려 주시면 감사하겠습니다.\n{반} 담임 {선생님}' },
   { id: 'p4', title: '상담 일정', cat: '학부모', body: '학부모님, 안녕하세요. {반} 담임 {선생님}입니다.\n{이름}이 상담 일정을 안내드립니다.\n편하신 시간을 알려 주세요.' }
@@ -3467,14 +3498,26 @@ function smsLoad() {
   if (SMS.tpls) return;
   try { var t = JSON.parse(LS.get('smsTpl', 'null')); SMS.tpls = Array.isArray(t) ? t : null; } catch (e) { SMS.tpls = null; }
   if (!SMS.tpls) SMS.tpls = SMS_DEFAULT.map(function (x) { return Object.assign({}, x); });
+  if (LS.get('smsv', '') !== '2') { smsMoveToParent(); smsSave(); LS.set('smsv', '2'); }
   SMS.cons = SMS.cons || {};   // 연락처는 시트에서 «메모리로만» — 폰 저장소에는 남기지 않는다
+}
+/* 2026-12-01 사용자 지정 — 학생용 문구를 모두 학부모용으로 옮긴다(폰마다 한 번). 학부모 쪽에 같은 이름이 있으면 뒤엣것에 « 2» */
+function smsMoveToParent() {
+  var seen = {};
+  SMS.tpls.forEach(function (t) { if (t.cat === '학생') t.cat = '학부모'; });
+  SMS.tpls.forEach(function (t) {
+    if (t.cat !== '학부모') return;
+    var base = String(t.title || '').trim(), nm = base, k = 2;
+    while (seen[nm]) nm = base + ' ' + (k++);
+    seen[nm] = 1; t.title = nm;
+  });
 }
 function smsSave() { LS.set('smsTpl', JSON.stringify(SMS.tpls)); try { localStorage.removeItem('phone.smsCon'); } catch (e) { /* 예전 판이 남긴 연락처가 있으면 지운다 */ } }
 function smsIsIos() { return /iPhone|iPad|iPod/i.test(navigator.userAgent || ''); }
 function smsTel(s) { return String(s || '').replace(/[^\d+]/g, ''); }
 function smsOkTel(s) { var d = smsTel(s).replace(/^\+82/, '0'); return /^0\d{8,10}$/.test(d); }
 function smsFmtTel(s) { var d = smsTel(s).replace(/^\+82/, '0'); if (/^010\d{8}$/.test(d)) return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7); return String(s || '').trim(); }
-function smsDateTxt() { var d = new Date(); return (d.getMonth() + 1) + '월 ' + d.getDate() + '일(' + DOWN[d.getDay()] + ')'; }
+function smsDateTxt() { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(SMS.dateFor || ''), d = m ? new Date(+m[1], +m[2] - 1, +m[3]) : new Date(); return (d.getMonth() + 1) + '월 ' + d.getDate() + '일(' + DOWN[d.getDay()] + ')'; }
 function smsClsTxt(c) { var m = String(c || '').match(/^(\d)-(\d+)$/); return m ? m[1] + '학년 ' + m[2] + '반' : ''; }
 /* 이름에서 «성» 을 뗀 이름 — 강재은 → 재은. 두 글자 이름(이준)은 한 글자(준), 복성(남궁·황보 등)은 두 글자를 뗀다 */
 var SMS_BOKSUNG = ['남궁', '황보', '제갈', '사공', '선우', '서문', '독고', '동방', '어금', '망절', '소봉', '장곡', '황목', '탁발'];
@@ -3568,6 +3611,7 @@ function viewSms() {
 function smsComposerHtml() {
   var tg = SMS.target, tags = SMS.tpls.filter(function (t) { return t.cat === tg; }), act = smsActive();
   var con = smsCurCon(), nums = con ? smsNumsOf(con) : [], myCls = smsMyCls();
+  if (con && !SMS.num && nums.length) SMS.num = smsDefNum(con);
   if (myCls && !SMS.rosterList && !SMS.rosterBusy) smsLoadRoster();
   if (myCls) smsLoadCons();
   var h = '<div class="card att-form"><h2>발송 대상</h2><div class="seg2" style="margin-bottom:6px">'
@@ -4419,6 +4463,7 @@ function FEEDURL() {
 
 /* ── 업데이트 내역 ── */
 var CHANGES = [
+  { v: '2.20.0', items: ['새 출결을 저장하면 «학부모님께 문자도 보낼까요?» 하고 물어요 — «문자 문구 열기» 를 누르면 그 학생·학부모 번호·맞는 문구가 골라진 채 열립니다', '문자 문구는 처음부터 «학부모» 가 골라져 있어요. 학생용 예시 문구도 모두 학부모 쪽으로 옮겼습니다'] },
   { v: '2.18.0', items: ['시간표 › 체육수업진도 › «차시 목록» 에서 차시를 넣고 고칠 수 있어요 — 학년·종목을 고르고 줄을 누르면 유형·주제·내용을 고치고 순서를 바꿉니다', '수행평가·종목도 폰에서 더할 수 있어요. 지우기는 한 번 더 눌러야 지워집니다', 'PC 웹앱·지비스와 같은 자료라 어디서 고쳐도 함께 바뀝니다'] },
   { v: '2.15.2', items: ['학년 일정을 고칠 때 날짜도 바꿀 수 있어요 — 바꾸면 그 날짜로 옮겨집니다'] },
   { v: '2.15.1', items: ['학사일정의 학년 일정(3학년부 시트 등)을 이제 고칠 수 있어요 — 일정 줄의 ✏️ 를 눌러 구분·내용·세부사항을 바꾸고 저장하세요'] },
@@ -5231,6 +5276,8 @@ function wire() {
     var l = attReasonChips().slice(); if (l.indexOf(v) < 0) l.push(v); attPhrSave(l); draw(); }); });
   var pn = $('attPhrNew'); if (pn) pn.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); var ab = APP.querySelector('[data-attphradd]'); if (ab) ab.click(); } });
   APP.querySelectorAll('[data-attundo]').forEach(function (b) { b.addEventListener('click', attUndo); });
+  APP.querySelectorAll('[data-attsms]').forEach(function (b) { b.addEventListener('click', attSmsGo); });
+  APP.querySelectorAll('[data-attsmsx]').forEach(function (b) { b.addEventListener('click', function () { if (ATT.last) ATT.last.ask = false; draw(); }); });
   APP.querySelectorAll('[data-theme]').forEach(function (b) { b.addEventListener('click', function () { setTheme(b.dataset.theme); draw(); }); });
   APP.querySelectorAll('[data-attdelask]').forEach(function (b) { b.addEventListener('click', function () { ATT.delAsk = Number(b.dataset.attdelask); ATT.msg = ''; draw(); }); });
   APP.querySelectorAll('[data-attdelno]').forEach(function (b) { b.addEventListener('click', function () { ATT.delAsk = -1; draw(); }); });
@@ -5267,7 +5314,7 @@ function wire() {
   on('[data-smstdel]', function (b) { smsSyncDraft(); SMS.confirm = 'tdel:' + b.dataset.smstdel; draw(); });
   on('[data-smstdel2]', function (b) { SMS.tpls = SMS.tpls.filter(function (x) { return x.id !== b.dataset.smstdel2; }); smsSave(); SMS.confirm = ''; SMS.tag = ''; SMS.draftFor = ''; SMS.note = ''; draw(); });
   on('[data-smsdelx]', function () { SMS.confirm = ''; draw(); });
-  on('[data-smsrs]', function (b) { smsSyncDraft(); SMS.who = b.dataset.smsrs; var c = smsCurCon(); SMS.num = c ? smsDefNum(c) : ''; SMS.msg = ''; draw(); });
+  on('[data-smsrs]', function (b) { smsSyncDraft(); SMS.who = b.dataset.smsrs; SMS.dateFor = ''; var c = smsCurCon(); SMS.num = c ? smsDefNum(c) : ''; SMS.msg = ''; draw(); });
   on('[data-smsnum]', function (b) { smsSyncDraft(); SMS.num = b.dataset.smsnum; draw(); });
   var sg = $('smsGo'); if (sg) sg.addEventListener('click', function () { smsSyncDraft(); smsSend(); });
   /* 연락처(시트) */
