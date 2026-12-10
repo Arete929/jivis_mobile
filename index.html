@@ -718,6 +718,16 @@ button.tg.evadd:focus-visible{outline:2px solid var(--accent);outline-offset:2px
 .gpl .gpx.ask{background:var(--accent);color:var(--on);padding:0 10px}
 .gpl .gpx:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .gpl .gpx.gpm{font-size:13px;margin-left:2px}
+/* v2.21.0 — 고치기·지우기 36px 선 아이콘, 출결 «증빙» 40px(손가락 자리) */
+.gpl .gpx{min-width:36px;min-height:36px;padding:0;margin-left:4px;vertical-align:middle}
+.gpl .gpx .li{width:17px;height:17px}
+.gpl .gpx.ask{padding:0 12px}
+button.tg.ev,button.tg.evadd{min-height:40px;padding:0 14px;font-size:13px}
+button.tg.ev .li{width:16px;height:16px}
+.top .back .li{width:24px;height:24px}
+.mlnone{margin:10px 0;padding:11px 14px;border:1.5px dashed var(--line);border-radius:14px;color:var(--dim);font-size:13px;font-weight:700;text-align:center}
+.mlnone.today{border-color:var(--accent);color:var(--accent)}
+.vfoot{margin:18px 0 4px;text-align:center;color:var(--dim);font-size:12px;line-height:1.6}
 .gpedit.mod{border-color:var(--accent)}.gpedit.mod>b small{font-weight:600;color:var(--dim)}
 .gpedit.mod .fld{font-size:16px}
 .gpedit textarea.fld{min-height:84px;resize:vertical;font-size:16px;line-height:1.45}
@@ -954,8 +964,8 @@ textarea.pgli{resize:vertical;min-height:64px}
 
 <script>
 /* ══════════════════════════════════════════════════════════
-   지비스 모바일 | @version 2.20.0
-   수정요약: v2.20.0 문자 문구 — 처음 대상이 «학부모», 학생용 예시 문구를 모두 학부모용으로 옮김(폰마다 한 번) · 새 출결을 저장하면 «학부모님께 문자도 보낼까요?» → 그 학생·학부모 번호·맞는 문구로 문자 문구 화면을 연다 / v2.19.2 새 출결 «언제인가요?» 에 오늘 기준 이번 주 월~금을 모두(오늘 표시) / v2.19.1 예시 문구를 생리통·체험학습·병원진료·전일 병원진료 후 증상 지속으로 인해 가정에서 휴식을 취함 넷으로(폰마다 한 번 바꿔 허브로 맞춤) / v2.19.0 ① 새 출결 적기를 질문 창으로 — 명단 → 날짜 → 어떤 출결(유형 인정·질병·미인정·기타 → 구분 결석·지각·조퇴·결과) → 교시(지각 «몇 교시에 왔나요?»·조퇴 «몇 교시에 나갔나요?», +정문) → 신청사유(내 문구) → 확인, 출결 줄마다 «고치기»(같은 창, 다리 att-edit) ② 하단 메뉴를 옆으로 밀어 숨은 메뉴까지(«더보기» 는 오른쪽 붙박이) / v2.18.2 출결 학생 표시를 «3213 윤라현»(학번 먼저) 꼴로 — 홈·출결 화면 오늘 출결, 출결 목록, 증빙 붙일 줄 고르기 / v2.18.1 차시 목록 — 저장 중엔 위로·아래로·지우기·저장 단추를 막아 두 번 눌러 두 칸 옮겨지던 것 막음 / v2.18.0 체육수업진도 «차시 목록» — 폰에서 차시·수행평가·종목을 넣고 고친다(유형·주제·내용, 위로/아래로, 지우기는 두 번 눌러서). 폰 안 체육수업진도를 1.67.0 → 1.77.0 으로(웹앱과 같은 계산, 전환기보드 가져오기 포함). / v2.17.0 학급 시간표의 바뀐 수업(교체·보강)을 칸 테두리·배경(주황)으로 구분 — 바뀐 과목·교사를 맞바꿈 아이콘과 함께 한 줄로 강조, 원래 과목·교사는 아래 흐린 회색(다리 1.15.1 이 이번 주 실제 시간표를 줌). / v2.16.1 다크 테마에서 입력칸(문자 문구 작성 등) 글자가 검정이라 안 보이던 것 — 입력칸 글자색을 테마색으로, 안내 글자(placeholder)도 보이게. / v2.16.0 넓은 화면(폴드를 펼침·태블릿)의 왼쪽 사이드바에 «더보기» 에 숨어 있던 화면도 모두 펼쳐 보임(좁은 화면은 전처럼 4칸 + 더보기). / v2.15.2 학년 일정 고치기에서 날짜도 바꾼다(날짜 칸 — 바꾸면 그 날짜로 옮기고 확인 체크도 함께). / v2.15.1 학년 일정(학년부 일지) 한 건의 구분·내용·세부사항 고치기 — 일정 줄의 ✏️(허브 1.8.1 · 일지 다리 1.9.0). / v2.15.0 학생기록 — 폰에서 PC 지비스와 같은 학생기록(구글 시트)을 보고·적고·고치고·지운다(반 칩·카테고리 칩·학생 칩, 지우기는 확인 상자, 폴드 펼침은 왼쪽 명단·오른쪽 기록). 허브 op 'rec'(허브 1.8.0). / v2.14.1 학년 시간표 — 처음 열 때 고른 칸이 모든 반 빈 시간이면 가까운 수업 시간으로. / v2.14.0 «체육수업진도» 를 폰 모양으로 — 이번 주·다음 주를 넘겨 가며 표로 보고, 칸을 누르면 수업 메모·차시 배정을 폰에서 바로 한다(계산·저장은 숨겨 둔 진도 웹앱이 한다. 원본 화면은 단추로). «내 시간표» 의 이번 주를 홈의 «오늘 수업» 과 같은 자료(체육수업진도 — 수업이동·보강·대여·학사일정 반영)로 그린다. 컴시간 원본은 단추로 바꿔 볼 수 있다. / v2.13.0 시간표에 «학년 시간표» 탭 — 학년을 고르고 요일×교시 칸을 누르면 그 시간에 그 학년 모든 반의 과목·교과교사가 나온다(학급 시간표와 같은 자료). / v2.12.0 폰에 든 체육수업진도 앱을 1.65.2 → 1.67.0 으로 갈아 끼움(순연·보강 계산이 웹 진도앱과 같아진다). 허브도 calbak 묶음을 받는다. / v2.11.1 보강(진도앱 kind 'cover')을 «대여 · 내어줌» 으로 잘못 보이던 것 — «보강 + 어느 반» 으로 따로 보인다. / v2.11.0 폰에서 학년 일정(학년부 일지) 넣기·지우기 — 허브 op 'plan'(cats·add·del). 지우기는 두 번 눌러야 하고, 시트와 개수가 다르면 건드리지 않는다. / v2.10.2 PC 에서 붙인 증빙이 폰에 늦게 보이던 것 — 목록을 1분만 묵혀 두고 허브도 폴더를 새로 읽게 했다. / v2.10.1 증빙을 받다 늦어지면 한 번 더 해 보고, 그래도 안 되면 «못 받았습니다 — 다시 눌러 보세요» 를 보인다(«받는 중…» 에서 멈추던 것 고침). 기다리는 시간도 넉넉히(미리보기 90초·올리기 3분). / v2.10.0 줄을 못 찾은 증빙을 폰에서 «줄에 붙이기»(허브가 제 이름으로 다시 저장, 큰 것은 줄여서, 옛것은 휴지통). / v2.9.0 폰에서 증빙 올리기(＋ 증빙 — 사진 고르기·찍기·붙여넣기, 1600px JPEG 으로 줄여 보냄) · 큰 사진은 미리보기로 바로 보기 · 줄을 못 찾은 증빙 모아 보기. / v2.8.0 폴드6 — 펼치면 출결이 두 칸(왼쪽 오늘·적기 / 오른쪽 달 목록), 접으면 한 줄. 접었다 펴면 스스로 다시 짜인다. / v2.7.0 출결 증빙서류를 폰에서 바로 봄 — 줄의 «증빙» 단추 → 사진 보기(확대·여러 장 넘기기). PC 가 드라이브에 올린 것을 허브가 대신 읽어 온다. / v2.6.0 홈 오늘 수업에서 수업 메모 쓰기·고치기(웹앱 saveMemo — 진도앱 날짜별 조회와 같은 자료, 저장시각 표시, 저장 실패는 알림). / v2.5.1 홈 오늘 수업에 수업 대여(빌려옴·내어줌)·학사일정 활동 시간(영어듣기평가)·수업이동·밀림 표시. / v2.5.0 홈 — 오늘 수업에 차시 내용·메모(체육수업진도 웹앱을 숨겨서 미리 띄워 계산), 오늘 급식 전체 메뉴+여중/여고 단추, 오늘 출결 먼저(없으면 «모두 왔어요», 출결 화면 맨 위에도). / v2.4.0 반응형 — 폴드 접음(좁은 겉화면)·펼침(넓은 안화면)·태블릿: 640px 이상이면 메뉴가 왼쪽 세로 띠, 홈 카드 두 줄(800px~), 더보기는 가운데 창, 시간표 웹앱도 띠 옆에 맞춰 자리잡고 접었다 펴면 바로 다시 맞춤. / v2.3.0 시간표(체육수업진도)에 확대·축소 + 가로 맞춤·세로 맞춤 단추. / v2.2.0 «시간표» 가 체육수업진도 웹앱(v1.65.2) 그대로 — 시간표·계획 / 날짜별 조회 / 진도표, 편집·저장까지(허브 경유, jd/ 폴더). 컴시간 «내 시간표»·«학급 시간표» 는 같은 화면의 다른 칸으로. / v2.1.0 학사일정에 학년부 일지(학년 일정) 함께 보기 — 학년 켜기·구분 고르기, 홈 «앞으로 7일» 에도. / v2.0.0 «전부» — 혜원이지 모바일의 화면(시간표·급식·학사일정·주간업무·출결·문자 문구·바로가기)을 지비스 전용으로 옮기고 홈을 새로 짬.
+   지비스 모바일 | @version 2.21.0
+   수정요약: v2.21.0 디자인 점검(12/10) — 홈 «앞으로 7일» 안의 고치기·지우기 단추 뺌(단추 안 단추), 하단 메뉴 «이름», 급식 점심 없는 날을 한 줄로 묶음, 학사일정 고치기·지우기 36px 선 아이콘·출결 «증빙» 40px, 뒤로 단추 꺾쇠 아이콘, 버전 바닥글 / v2.20.0 문자 문구 — 처음 대상이 «학부모», 학생용 예시 문구를 모두 학부모용으로 옮김(폰마다 한 번) · 새 출결을 저장하면 «학부모님께 문자도 보낼까요?» → 그 학생·학부모 번호·맞는 문구로 문자 문구 화면을 연다 / v2.19.2 새 출결 «언제인가요?» 에 오늘 기준 이번 주 월~금을 모두(오늘 표시) / v2.19.1 예시 문구를 생리통·체험학습·병원진료·전일 병원진료 후 증상 지속으로 인해 가정에서 휴식을 취함 넷으로(폰마다 한 번 바꿔 허브로 맞춤) / v2.19.0 ① 새 출결 적기를 질문 창으로 — 명단 → 날짜 → 어떤 출결(유형 인정·질병·미인정·기타 → 구분 결석·지각·조퇴·결과) → 교시(지각 «몇 교시에 왔나요?»·조퇴 «몇 교시에 나갔나요?», +정문) → 신청사유(내 문구) → 확인, 출결 줄마다 «고치기»(같은 창, 다리 att-edit) ② 하단 메뉴를 옆으로 밀어 숨은 메뉴까지(«더보기» 는 오른쪽 붙박이) / v2.18.2 출결 학생 표시를 «3213 윤라현»(학번 먼저) 꼴로 — 홈·출결 화면 오늘 출결, 출결 목록, 증빙 붙일 줄 고르기 / v2.18.1 차시 목록 — 저장 중엔 위로·아래로·지우기·저장 단추를 막아 두 번 눌러 두 칸 옮겨지던 것 막음 / v2.18.0 체육수업진도 «차시 목록» — 폰에서 차시·수행평가·종목을 넣고 고친다(유형·주제·내용, 위로/아래로, 지우기는 두 번 눌러서). 폰 안 체육수업진도를 1.67.0 → 1.77.0 으로(웹앱과 같은 계산, 전환기보드 가져오기 포함). / v2.17.0 학급 시간표의 바뀐 수업(교체·보강)을 칸 테두리·배경(주황)으로 구분 — 바뀐 과목·교사를 맞바꿈 아이콘과 함께 한 줄로 강조, 원래 과목·교사는 아래 흐린 회색(다리 1.15.1 이 이번 주 실제 시간표를 줌). / v2.16.1 다크 테마에서 입력칸(문자 문구 작성 등) 글자가 검정이라 안 보이던 것 — 입력칸 글자색을 테마색으로, 안내 글자(placeholder)도 보이게. / v2.16.0 넓은 화면(폴드를 펼침·태블릿)의 왼쪽 사이드바에 «더보기» 에 숨어 있던 화면도 모두 펼쳐 보임(좁은 화면은 전처럼 4칸 + 더보기). / v2.15.2 학년 일정 고치기에서 날짜도 바꾼다(날짜 칸 — 바꾸면 그 날짜로 옮기고 확인 체크도 함께). / v2.15.1 학년 일정(학년부 일지) 한 건의 구분·내용·세부사항 고치기 — 일정 줄의 ✏️(허브 1.8.1 · 일지 다리 1.9.0). / v2.15.0 학생기록 — 폰에서 PC 지비스와 같은 학생기록(구글 시트)을 보고·적고·고치고·지운다(반 칩·카테고리 칩·학생 칩, 지우기는 확인 상자, 폴드 펼침은 왼쪽 명단·오른쪽 기록). 허브 op 'rec'(허브 1.8.0). / v2.14.1 학년 시간표 — 처음 열 때 고른 칸이 모든 반 빈 시간이면 가까운 수업 시간으로. / v2.14.0 «체육수업진도» 를 폰 모양으로 — 이번 주·다음 주를 넘겨 가며 표로 보고, 칸을 누르면 수업 메모·차시 배정을 폰에서 바로 한다(계산·저장은 숨겨 둔 진도 웹앱이 한다. 원본 화면은 단추로). «내 시간표» 의 이번 주를 홈의 «오늘 수업» 과 같은 자료(체육수업진도 — 수업이동·보강·대여·학사일정 반영)로 그린다. 컴시간 원본은 단추로 바꿔 볼 수 있다. / v2.13.0 시간표에 «학년 시간표» 탭 — 학년을 고르고 요일×교시 칸을 누르면 그 시간에 그 학년 모든 반의 과목·교과교사가 나온다(학급 시간표와 같은 자료). / v2.12.0 폰에 든 체육수업진도 앱을 1.65.2 → 1.67.0 으로 갈아 끼움(순연·보강 계산이 웹 진도앱과 같아진다). 허브도 calbak 묶음을 받는다. / v2.11.1 보강(진도앱 kind 'cover')을 «대여 · 내어줌» 으로 잘못 보이던 것 — «보강 + 어느 반» 으로 따로 보인다. / v2.11.0 폰에서 학년 일정(학년부 일지) 넣기·지우기 — 허브 op 'plan'(cats·add·del). 지우기는 두 번 눌러야 하고, 시트와 개수가 다르면 건드리지 않는다. / v2.10.2 PC 에서 붙인 증빙이 폰에 늦게 보이던 것 — 목록을 1분만 묵혀 두고 허브도 폴더를 새로 읽게 했다. / v2.10.1 증빙을 받다 늦어지면 한 번 더 해 보고, 그래도 안 되면 «못 받았습니다 — 다시 눌러 보세요» 를 보인다(«받는 중…» 에서 멈추던 것 고침). 기다리는 시간도 넉넉히(미리보기 90초·올리기 3분). / v2.10.0 줄을 못 찾은 증빙을 폰에서 «줄에 붙이기»(허브가 제 이름으로 다시 저장, 큰 것은 줄여서, 옛것은 휴지통). / v2.9.0 폰에서 증빙 올리기(＋ 증빙 — 사진 고르기·찍기·붙여넣기, 1600px JPEG 으로 줄여 보냄) · 큰 사진은 미리보기로 바로 보기 · 줄을 못 찾은 증빙 모아 보기. / v2.8.0 폴드6 — 펼치면 출결이 두 칸(왼쪽 오늘·적기 / 오른쪽 달 목록), 접으면 한 줄. 접었다 펴면 스스로 다시 짜인다. / v2.7.0 출결 증빙서류를 폰에서 바로 봄 — 줄의 «증빙» 단추 → 사진 보기(확대·여러 장 넘기기). PC 가 드라이브에 올린 것을 허브가 대신 읽어 온다. / v2.6.0 홈 오늘 수업에서 수업 메모 쓰기·고치기(웹앱 saveMemo — 진도앱 날짜별 조회와 같은 자료, 저장시각 표시, 저장 실패는 알림). / v2.5.1 홈 오늘 수업에 수업 대여(빌려옴·내어줌)·학사일정 활동 시간(영어듣기평가)·수업이동·밀림 표시. / v2.5.0 홈 — 오늘 수업에 차시 내용·메모(체육수업진도 웹앱을 숨겨서 미리 띄워 계산), 오늘 급식 전체 메뉴+여중/여고 단추, 오늘 출결 먼저(없으면 «모두 왔어요», 출결 화면 맨 위에도). / v2.4.0 반응형 — 폴드 접음(좁은 겉화면)·펼침(넓은 안화면)·태블릿: 640px 이상이면 메뉴가 왼쪽 세로 띠, 홈 카드 두 줄(800px~), 더보기는 가운데 창, 시간표 웹앱도 띠 옆에 맞춰 자리잡고 접었다 펴면 바로 다시 맞춤. / v2.3.0 시간표(체육수업진도)에 확대·축소 + 가로 맞춤·세로 맞춤 단추. / v2.2.0 «시간표» 가 체육수업진도 웹앱(v1.65.2) 그대로 — 시간표·계획 / 날짜별 조회 / 진도표, 편집·저장까지(허브 경유, jd/ 폴더). 컴시간 «내 시간표»·«학급 시간표» 는 같은 화면의 다른 칸으로. / v2.1.0 학사일정에 학년부 일지(학년 일정) 함께 보기 — 학년 켜기·구분 고르기, 홈 «앞으로 7일» 에도. / v2.0.0 «전부» — 혜원이지 모바일의 화면(시간표·급식·학사일정·주간업무·출결·문자 문구·바로가기)을 지비스 전용으로 옮기고 홈을 새로 짬.
      ★ 허브 연결(기기 열쇠) · 앱 잠금(지문/숫자 6자리) · 하단 메뉴 4칸+더보기(끌어서 바꾸기) · 이 폰에서 모두 지우기.
      ★ 바깥 글꼴 요청 없음 · 칩·버튼 44px · 선 아이콘만 · 점검(2026-10-13) 지적 사항 반영.
    v1.0.1 점검 반영(어두운 화면 정답·오답 글자 대비, 짝맞추기 단추 이름). v1.0.0 첫 판 — 이름 외우기.
@@ -965,7 +975,8 @@ textarea.pgli{resize:vertical;min-height:64px}
    ★ 드롭다운(select)·alert/confirm/prompt 는 쓰지 않는다 — 칩·단추·화면 안 안내로 한다.
    ══════════════════════════════════════════════════════════ */
 
-var VERSION = '2.20.0';
+var VERSION = '2.21.0';
+var DEPLOYED = '';   /* 배포할 때 «YYYY-MM-DD HH:mm» 로 채운다(버전 바닥글) */
 /* 학급 시간표 «바뀐 수업» 아이콘(맞바꿈 화살표, 32px PNG — 선생님이 고른 그림) */
 var CHG_ICON = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFZUlEQVR42sVXXWxUVRD+Zs7Zbrfd3dpCaaFUxSAmJIYS/gqtrD6IthhCIoutCZiUCD74IEaSqsi6kQAtGkx80SCEqImU9clAeSK6/eNHVuCFKIFIEKGFFrpd6HbZe8/4sFv6D6UoTDK5Nze55/vONzNn5gD/mwUYAOMxGREBRMDjIEHp53QAU1Mk/OoRYQeYACCj6NnC6rruguqdXUB+OQGAz6dH+0NPDMiv4LtGIz67jqtVHr8VOnhm9vTSZTnFpSVos5ONHQd2VVJTuEV8Po1w2Hr4+KZ1Hs0ZgHY//8KcHS1m5TFJVB4RKayq7wHyy4lGKqEnEF8RTF+A/GlPw7YBkQElFLMQ2+ZWdC7EkElCwzZm3vpNngjQ2L5/5wglaPyq+xVCIZtnvFozY8XaPZNmzYZJmrupPkQfKwlv8TPIysuDnTRgzQYMjnyzM9beUL+cqLNZlqZI6PHj+xEKhZA9Y9aa2a9XQ2cgYVtjKkgmATYWQMwwtjCDzLwNmzwR4FB7Q/1yCoebBQEeN4HZfr8AADsdlpUwsPpYwxg1noOAiIaQOAm7sePnfS9JPBh54ENCDIiIQZza3Vg+PDT9JAhIzl1X686cU7aZANH3TbpAKsnOhkKUWkhkwvVjDJRTSfRqB+x47NL9qoBAJAiSAMBPnBKLWDEIBhZExJaxQ8A0WAWxDTI8yor+cz0j8tXHbckzoS0IjJ0DTERGRDzO0vXf6UyH83bkyBrE/uhKdHf32hbY5QWLrcYsVrsPMFbqPQXOVvTKdX1i10etvcf2VBJRjwSDRKOCMxsxxuNa8FZj2eYvy7suXMCp2qoVcuf8QSpYtDB34ct7c4qfKjJJmwZKmQQQELNIvNdRvHR5Vt7MmUj2WnB6dRq8trX36N5KYu4RYxiAGQ0cADyu0ppm34/t4j8t8bk7j1kqd8ErTATiu5yfGOaTAUxNPb1vztneLCuaxVrRJMkXD1yTrMU1LQA8qfUDd5OfhzSS/p0vqjm8aOP28pyiAisRg8NYSWXfPJtnRCaJkUIAeWn2g72TmK4yUafKfa6LtcN2epCMXuno33kFMcfEfMJA0Aw/ipn4swHw97eX5RRNsRI9lnZkabjzC1C8dutuysxKwhga3HZFRJRDSfTy31dunvhlnbnWepxu33CS0urmpag68UVta/y3faOC9y9CRCQi4nGVrmtctHFbeU7RFOtOzNakFCAAa0BlAhgj50kB8R6gKfj2oXjbt6/BPWuye/6y761EItF3dPcaIoqJbBkBnlIgECAJBr1Zi2sOLXxvW9kQ8DRFYwnsmLlHySlbabAzJy8rDoB6z3fe+vVcRX9vEBEaDTyVA8GgcZS88em8d7eV5UyfcmcI+KAGQ6xoLIcCQcDG2AYAVu3frxAQRkA43S3HJK8BQLmyn3TnF8BOgMD8sKNCqm+sJjOeP1gA6jvTtPXUnroeEBysyMjw01YEYsw9HBAx6eUezJgQIOo9f6q9oa7i5Nf1PWDwEBICkCY43GwcbrZH80wvLO1kiNX3wCOeBoJGfD5NTeG29oYdFRHQ4XnvbPIyyBjLsHIw4jduIHr5LybtwGjqKAerznNncfvinz8AQHD1anrQERpIkbBEcpcUVn14eP6GTV6TNEa7GJdaW/h0cH0dsnN+B4wCzKD4kgBM6O64COvi8f6xbWI55PPpVBrlLimsqo9WHhFZeVQSJXWtRrtLfHyPYZSGb2j8IRhk4bB1Nxz7t1dEbPvwkg9qvdqVDcvuy/P5fDrscinE4/aIlcJTBAjZ/839YrAS1Z93FlbXR5ExbRYN3PkehflVulkXpq9ZE5L4YY0Hz5aP66bL/6fs/wLNg4T9objaQAAAAABJRU5ErkJggg==';
 /* ── 테마 — auto · light · dark. 고른 것은 이 폰에만 기억한다 ── */
@@ -1435,6 +1446,7 @@ LINE_IC.fingerprint = '<path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><pat
 LINE_IC.grip = '<circle cx="9" cy="6" r="1.4"/><circle cx="15" cy="6" r="1.4"/><circle cx="9" cy="12" r="1.4"/><circle cx="15" cy="12" r="1.4"/><circle cx="9" cy="18" r="1.4"/><circle cx="15" cy="18" r="1.4"/>';
 LINE_IC.back = '<path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><path d="m18 9-6 6"/><path d="m12 9 6 6"/>';
 LINE_IC.edit = '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>';
+LINE_IC.x = '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>';
 LINE_IC.check = '<path d="M20 6 9 17l-5-5"/>';
 LINE_IC.shield = '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>';
 LINE_IC.clock = '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>';
@@ -1660,7 +1672,7 @@ function viewHome() {
 
   /* ④ 학사일정 */
   var m7 = acNext7Merged();
-  h += hcard('ac', 'cal', '앞으로 7일', m7.length ? m7.slice(0, 4).map(function (x) { return '<div class="mrow"><b>' + esc(x.date.slice(5).replace('-', '/')) + '</b>' + esc(x.events.join(' · ')) + x.gps.slice(0, 2).map(gpLine).join('') + '</div>'; }).join('') : '<span class="muted">조용합니다</span>');
+  h += hcard('ac', 'cal', '앞으로 7일', m7.length ? m7.slice(0, 4).map(function (x) { return '<div class="mrow"><b>' + esc(x.date.slice(5).replace('-', '/')) + '</b>' + esc(x.events.join(' · ')) + x.gps.slice(0, 2).map(function (o) { return gpLine(o, true); }).join('') + '</div>'; }).join('') : '<span class="muted">조용합니다</span>');
 
   /* ⑤ 주간업무 */
   var wk = thisWeek();
@@ -1671,7 +1683,7 @@ function viewHome() {
   h += '<div class="qrow"><button type="button" data-go="nm">' + lineIc('face') + '<span>이름 외우기</span></button><button type="button" data-go="sms">' + lineIc('sms') + '<span>문자 문구</span></button><button type="button" data-go="link">' + lineIc('link') + '<span>바로가기</span></button></div>';
 
   var at = D ? esc(D.at) : LS.get('cacheAt', '');
-  h += '<div class="foot">v' + VERSION + ' · 받은 때 ' + esc(at || '—') + (ERR ? '<br>' + esc(ERR) : '') + '</div>';
+  h += '<div class="foot">받은 때 ' + esc(at || '—') + (ERR ? '<br>' + esc(ERR) : '') + '</div>' + vFoot();
   return h;
 }
 
@@ -1693,7 +1705,7 @@ function viewSet() {
     h += '<div class="ask">이 폰의 열쇠·사진·저장된 자료를 모두 지우고 연결을 끊을까요? <button type="button" class="btn sm" data-set="wipeok">지우기</button><button type="button" class="btn ghost sm" data-set="x">아니요</button></div>'
       + '<p class="note2">허브에는 이 폰이 «연결됨» 으로 남아 있어요. 폰을 잃어버린 경우라면 PC 에서 이 폰을 끊어 주세요.</p>';
   } else h += '<button type="button" class="btn ghost" data-set="wipe">' + lineIc('shield') + ' 이 폰에서 모두 지우기</button>';
-  h += '</div><div class="foot">지비스 모바일 v' + VERSION + ' · 허브 ' + esc(HUB.url ? '연결됨' : '없음') + '</div>';
+  h += '</div><div class="foot">허브 ' + esc(HUB.url ? '연결됨' : '없음') + '</div>' + vFoot();
   return h;
 }
 function wipeAll() {
@@ -1965,8 +1977,24 @@ function viewMeal() {
   var schools = (wk.schools && wk.schools.length) ? wk.schools : [{ name: wk.school || '', short: '', meals: wk.meals || [] }];
   var byS = schools.map(function (s) { var m = {}; (s.meals || []).forEach(function (x) { m[x.date] = x; }); return m; });
   var any = schools.some(function (s) { return (s.meals || []).length; });
-  h += dates.map(function (iso) {
+  /* v2.21.0 — 점심 없는 날(급식지도도 없는 날)이 이어지면 점선 한 줄로 묶는다 */
+  var out = [], run = [];
+  var flush = function () {
+    if (!run.length) return;
+    var a = run[0], b = run[run.length - 1], td = run.indexOf(today) >= 0;
+    out.push('<div class="mlnone' + (td ? ' today' : '') + '">' + mlMd(a) + ' (' + mlDow(a) + ')' + (run.length > 1 ? ' ~ ' + mlMd(b) + ' (' + mlDow(b) + ')' : '') + ' 점심 없음' + (td ? ' · 오늘' : '') + '</div>');
+    run = [];
+  };
+  dates.forEach(function (iso) {
     var g = dutyOf(iso), got = byS.map(function (m) { return m[iso]; });
+    if (!got.some(Boolean) && !g && iso !== MLFOCUS) { run.push(iso); return; }
+    flush(); out.push(mlDayCard(iso, g, got));
+  });
+  flush();
+  h += out.join('');
+  if (!any) h += '<div class="muted" style="text-align:center;margin-top:6px">이 주에는 올라온 급식이 없습니다 (방학이거나 아직 안 올라왔습니다)</div>';
+  return h;
+  function mlDayCard(iso, g, got) {
     var cls = 'card meal' + (iso === today ? ' today' : '') + (iso === MLFOCUS ? ' focus' : '');
     var head = '<div class="day">' + mlMd(iso) + ' (' + mlDow(iso) + ')' + (iso === today ? ' · 오늘' : '') + '</div>';
     var duty = g ? '<div class="duty">' + (g.name ? '급식지도 <b>' + esc(g.name) + '</b>' + (g.note ? ' <small>' + esc(g.note) + '</small>' : '') : '<small>' + esc(g.note || '') + '</small>') + '</div>' : '';
@@ -1976,9 +2004,7 @@ function viewMeal() {
       var lab = '<div class="sch"><b>' + esc(s.short || s.name) + '</b>' + (m && m.kcal ? '<em>' + esc(m.kcal) + '</em>' : '') + (s.error ? '<small class="bad">못 받았습니다</small>' : '') + '</div>';
       return '<div class="sblk">' + lab + (m ? '<div class="dishes">' + m.dishes.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>' : '<div class="muted none1">점심 없음</div>') + '</div>';
     }).join('') + duty + '</div>';
-  }).join('');
-  if (!any) h += '<div class="muted" style="text-align:center;margin-top:6px">이 주에는 올라온 급식이 없습니다 (방학이거나 아직 안 올라왔습니다)</div>';
-  return h;
+  }
 }
 
 
@@ -3829,10 +3855,12 @@ function gpDaysOfMonth(month) {         // 그 달에 학년부 항목이 있는
   });
   return Object.keys(seen).map(Number);
 }
-function gpLine(o) {
+/* 버전 바닥글(전역 규칙) — 앱 제목 · 버전 · 배포 시각, ⓒKIMJINHO */
+function vFoot() { return '<div class="vfoot">지비스 · v' + VERSION + (DEPLOYED ? ' · 배포 ' + DEPLOYED + ' (KST)' : '') + '<br>ⓒKIMJINHO</div>'; }
+function gpLine(o, lite) {   /* lite — 홈 카드(카드 전체가 단추)에서는 고치기·지우기를 빼고 보기만(v2.21.0) */
   var x = o.x, t = x.title || x.detail || '';
   return '<span class="gpl h' + gpHue(x.cat) + (x.done ? ' done' : '') + '"><b>' + o.g + '학년</b>' + (x.cat ? '<em>' + esc(x.cat) + '</em>' : '') + '<span>' + esc(t) + '</span>'
-    + (x.title && x.detail ? '<small>' + esc(x.detail) + '</small>' : '') + gpModBtn(o) + gpDelBtn(o) + '</span>';
+    + (x.title && x.detail ? '<small>' + esc(x.detail) + '</small>' : '') + (lite ? '' : gpModBtn(o) + gpDelBtn(o)) + '</span>';
 }
 /* ── 일지 넣기·지우기 ────────────────────────────────────────
    학년부 일지는 학년마다 시트가 따로 있다. 폰은 허브에 부탁하고, 허브가 «일지 쓰기 다리» 를 부른다.
@@ -3854,7 +3882,7 @@ function gpDelBtn(o) {
   var k = gpDelKey(o); if (!k) return '';
   var ask = GPE.del === k + '|' + String(o.x.title || '').trim();
   return '<button type="button" class="gpx' + (ask ? ' ask' : '') + '" data-gpdel="' + esc(k) + '" data-gpt="' + esc(String(o.x.title || '').trim()) + '"'
-    + ' aria-label="' + esc(o.g + '학년 ' + (o.x.title || '') + ' 지우기') + '">' + (ask ? (GPE.delBusy ? '지우는 중…' : '지울까요?') : '✕') + '</button>';
+    + ' aria-label="' + esc(o.g + '학년 ' + (o.x.title || '') + ' 지우기') + '">' + (ask ? (GPE.delBusy ? '지우는 중…' : '지울까요?') : lineIc('x')) + '</button>';
 }
 function gpDelAsk(k, title) {
   var full = k + '|' + title;
@@ -3875,7 +3903,7 @@ function gpDelAsk(k, title) {
 function gpModBtn(o) {
   var k = gpDelKey(o); if (!k) return '';
   return '<button type="button" class="gpx gpm" data-gped="' + esc(k) + '" data-gpt="' + esc(String(o.x.title || '').trim()) + '"'
-    + ' aria-label="' + esc(o.g + '학년 ' + (o.x.title || '') + ' 고치기') + '">✏️</button>';
+    + ' aria-label="' + esc(o.g + '학년 ' + (o.x.title || '') + ' 고치기') + '">' + lineIc('edit') + '</button>';
 }
 function gpYear(month) {              // 학년도(3월~다음 2월) 기준 연도 — 항목은 월·일만 알고 있다
   var now = new Date(), m = Number(month);
@@ -4463,6 +4491,7 @@ function FEEDURL() {
 
 /* ── 업데이트 내역 ── */
 var CHANGES = [
+  { v: '2.21.0', items: ['급식에서 점심이 없는 날이 이어지면 한 줄로 묶어 보여요', '학사일정 고치기·지우기와 출결 «증빙» 단추를 누르기 쉽게 키웠어요', '하단 메뉴 «이름 외우기» 를 «이름» 으로 줄였어요'] },
   { v: '2.20.0', items: ['새 출결을 저장하면 «학부모님께 문자도 보낼까요?» 하고 물어요 — «문자 문구 열기» 를 누르면 그 학생·학부모 번호·맞는 문구가 골라진 채 열립니다', '문자 문구는 처음부터 «학부모» 가 골라져 있어요. 학생용 예시 문구도 모두 학부모 쪽으로 옮겼습니다'] },
   { v: '2.18.0', items: ['시간표 › 체육수업진도 › «차시 목록» 에서 차시를 넣고 고칠 수 있어요 — 학년·종목을 고르고 줄을 누르면 유형·주제·내용을 고치고 순서를 바꿉니다', '수행평가·종목도 폰에서 더할 수 있어요. 지우기는 한 번 더 눌러야 지워집니다', 'PC 웹앱·지비스와 같은 자료라 어디서 고쳐도 함께 바뀝니다'] },
   { v: '2.15.2', items: ['학년 일정을 고칠 때 날짜도 바꿀 수 있어요 — 바꾸면 그 날짜로 옮겨집니다'] },
@@ -4820,7 +4849,7 @@ function nmWire() {
    · 놓는 법(navMove): 칸 → 칸 = 그 자리에 끼워 넣기 / 더보기 → 칸 = 그 칸의 것과 맞바꿈 / 칸 → 더보기 타일 = 맞바꿈.
    · 순서는 허브의 작은 값('nav')에 올라가 다른 폰·PC 와 같아진다. */
 var NAVITEMS = {
-  home: ['홈', 'home'], tt: ['시간표', 'book'], att: ['출결', 'att'], nm: ['이름 외우기', 'face'], rec: ['학생기록', 'rec'], meal: ['급식', 'meal'],
+  home: ['홈', 'home'], tt: ['시간표', 'book'], att: ['출결', 'att'], nm: ['이름', 'face'], rec: ['학생기록', 'rec'], meal: ['급식', 'meal'],
   ac: ['학사일정', 'cal'], work: ['주간업무', 'work'], sms: ['문자 문구', 'sms'], link: ['바로가기', 'link'], set: ['설정', 'gear']
 };
 var NAVALL = ['home', 'tt', 'att', 'nm', 'rec', 'meal', 'ac', 'work', 'sms', 'link', 'set'];
@@ -5174,7 +5203,7 @@ function draw() {
   else body = viewHome();
 
   APP.innerHTML = '<header class="top">'
-    + (VIEW === 'home' ? '' : (HI > 0 ? '<button type="button" class="back" data-nav="back" aria-label="뒤로 가기">‹</button>' : '<button type="button" class="back" data-go="home" aria-label="홈">‹</button>'))
+    + (VIEW === 'home' ? '' : (HI > 0 ? '<button type="button" class="back" data-nav="back" aria-label="뒤로 가기">' + lineIc('prev') + '</button>' : '<button type="button" class="back" data-go="home" aria-label="홈">' + lineIc('prev') + '</button>'))
     + (VIEW === 'home' ? '<img class="logo" src="logo-256.png" alt="">' : '')
     + '<h1>' + esc(TITLES[VIEW] || '지비스') + '</h1>'
     + (VIEW === 'home' ? '<button type="button" class="act" data-go="set">설정</button>' : '')
