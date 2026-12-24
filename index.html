@@ -983,9 +983,9 @@ textarea.pgli{resize:vertical;min-height:64px}
 .attdel.attfix{margin-left:auto;color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,transparent)}.attfix+.attdel{margin-left:0}
 .attsms{margin:8px 0;padding:12px 14px}.attsms b{display:block;font-size:15px}.attsms p{margin:4px 0 10px;font-size:13px;color:var(--dim)}.attsms .mlrow{gap:8px}
 /* ══ 생활기록부(v2.25.0) — 허락받은 그림(2026-12-24)의 모양 그대로 ══ */
-:root{--sgwa:#FBDDA3;--sgwf:#5A3402;--sgok:#DDF1E6;--sgof:#0A5C41;--sgvs:var(--card);--sgbl:var(--line)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sgwa:#4A3410;--sgwf:#FFD48A;--sgok:#17503C;--sgof:#B4F5DA;--sgvs:#33514C;--sgbl:#4A5B55}}
-:root[data-theme="dark"]{--sgwa:#4A3410;--sgwf:#FFD48A;--sgok:#17503C;--sgof:#B4F5DA;--sgvs:#33514C;--sgbl:#4A5B55}
+:root{--la2:#e4f1e9;--lb2:#fbefd9;--lc2:#fae7e3;--ld2:#e9edf3;--laf:#1d6b45;--lbf:#8f5a0e;--lcf:#a33a2c;--ldf:#4d5d75;--sgwa:#FBDDA3;--sgwf:#5A3402;--sgok:#DDF1E6;--sgof:#0A5C41;--sgvs:var(--card);--sgbl:var(--line)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--la2:#173527;--lb2:#3a2a10;--lc2:#40211c;--ld2:#263140;--laf:#8fd6ae;--lbf:#f0c67c;--lcf:#f2a899;--ldf:#b9c7dc;--sgwa:#4A3410;--sgwf:#FFD48A;--sgok:#17503C;--sgof:#B4F5DA;--sgvs:#33514C;--sgbl:#4A5B55}}
+:root[data-theme="dark"]{--la2:#173527;--lb2:#3a2a10;--lc2:#40211c;--ld2:#263140;--laf:#8fd6ae;--lbf:#f0c67c;--lcf:#f2a899;--ldf:#b9c7dc;--sgwa:#4A3410;--sgwf:#FFD48A;--sgok:#17503C;--sgof:#B4F5DA;--sgvs:#33514C;--sgbl:#4A5B55}
 .sgp button,.sgs button{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .sgp button:focus-visible,.sgs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .sgp button:disabled,.sgs button:disabled{cursor:default}
@@ -1035,7 +1035,7 @@ textarea.pgli{resize:vertical;min-height:64px}
 .sgp .kv>b{font-size:14px;font-weight:800;white-space:nowrap}
 .sgp .kv .v{font-size:14px;color:var(--fg2);line-height:1.5;word-break:keep-all}
 .sgp .kv button{font:inherit;font-size:14px;font-weight:700;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:11px;min-height:44px;min-width:66px;padding:0 12px;white-space:nowrap}
-.sgp .kv i{grid-column:1/-1;height:1px;background:var(--line)}
+.sgp .kv>i{grid-column:1/-1;height:1px;background:var(--line)}
 .savebar{position:fixed;left:0;right:0;bottom:var(--navh,73px);z-index:15;background:var(--bar);border-top:1px solid var(--line);box-shadow:0 -6px 16px rgba(0,0,0,.07);padding:8px 12px 7px}
 .savebar .r1{display:flex;align-items:center;gap:8px}
 .savebar .who{flex:1;min-width:0;margin:0;padding:0;border:0;background:none;box-shadow:none;gap:6px}
@@ -1090,6 +1090,7 @@ textarea.pgli{resize:vertical;min-height:64px}
 .sgp .kv .v.no{color:var(--dim)}.sgp .kv .v{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .sgst{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 18px;text-align:center;color:var(--fg2);font-size:15px;line-height:1.6}.sgst b{display:block;font-size:17px;color:var(--fg);margin:0 0 4px}.sgst .bt{margin-top:14px}
 .sgbar{height:6px;border-radius:3px;background:var(--card2);overflow:hidden;margin:14px auto 0;max-width:240px}.sgbar i{display:block;height:100%;width:38%;border-radius:3px;background:var(--accent);animation:sgmv 1.3s ease-in-out infinite alternate}@keyframes sgmv{from{transform:translateX(0)}to{transform:translateX(163%)}}
+.rk .o{word-break:keep-all}.rdg{font-style:normal;color:var(--dim)}.sgpg{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:11px 14px;margin:0 0 10px;font-size:14px;color:var(--fg2)}.sgpg[hidden]{display:none}.sgpg b{font-weight:600}.sgpg i{display:block;height:6px;border-radius:3px;background:var(--card2);overflow:hidden;margin-top:9px}.sgpg u{display:block;height:100%;border-radius:3px;background:var(--accent);transition:width .3s ease-out}
 @media (prefers-reduced-motion:reduce){.sgbar i{animation:none;width:100%;opacity:.5}}
 .savebar .r2 span.bad{color:var(--warn);font-weight:800}
 .savebar .who .ar:disabled{opacity:.35}.savebar .who .nm b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.savebar .who .nm small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1118,6 +1119,52 @@ textarea.pgli{resize:vertical;min-height:64px}
 .savebar .who .ar{border:1px solid var(--sgbl)}.savebar .who .ar:disabled{opacity:.5}.savebar .bt.p:disabled{color:var(--dim)}
 .sgp .acts .st.bl{background:var(--card2);color:var(--fg2);font-size:13.5px;border-radius:9px;padding:9px 12px;min-height:0}
 .sgp .pcl .linkbtn{padding:12px 6px;margin:-12px -2px}
+.lvb{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:22px;box-sizing:border-box;padding:0 5px;border-radius:6px;font-size:12.5px;font-weight:800;font-style:normal;color:#fff;flex:none;letter-spacing:-.02em}
+.lvb.lvq1{background:#1d6b45}.lvb.lvq2{background:#8f5a0e}.lvb.lvq3{background:#a33a2c}.lvb.lvq4{background:#4d5d75}
+.sgs h4{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}.sgs .lvc{display:inline-flex;gap:7px}.sgs .lvc .lvb{background:none;padding:0;min-width:0;height:auto}
+.sgs .lvc .lvq1{color:var(--laf)}.sgs .lvc .lvq2{color:var(--lbf)}.sgs .lvc .lvq3{color:var(--lcf)}.sgs .lvc .lvq4{color:var(--ldf)}
+.sgs .lvr{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;margin-bottom:8px}.sgs .lvr>.lvb{height:44px;border-radius:9px;font-size:14px;padding:0}.sgs .lvr>.lvb.lvq4{font-size:12.5px}
+.sgs .lvr .chip{display:inline-flex;align-items:center;gap:7px}.sgs .lvr .chip svg{width:15px;height:15px;flex:none;display:none}.sgs .lvr .chip.on svg{display:block}.sgs .lvr .chip.on{color:var(--fg);font-weight:700}
+.sgs .lvq1 .chip.on{background:var(--la2);border-color:var(--laf)}.sgs .lvq2 .chip.on{background:var(--lb2);border-color:var(--lbf)}.sgs .lvq3 .chip.on{background:var(--lc2);border-color:var(--lcf)}.sgs .lvq4 .chip.on{background:var(--ld2);border-color:var(--ldf)}
+.sgs .lvq1 .chip svg{color:var(--laf)}.sgs .lvq2 .chip svg{color:var(--lbf)}.sgs .lvq3 .chip svg{color:var(--lcf)}.sgs .lvq4 .chip svg{color:var(--ldf)}
+.sgs .ft .n{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 9px;font-weight:700;font-variant-numeric:tabular-nums}.sgs .ft .n span{display:inline-flex;align-items:center;gap:5px}
+.sgp .lvt{display:block}.sgp .lvt>span{display:flex;gap:7px;align-items:flex-start;margin:2px 0}.sgp .lvt>span>span{min-width:0;overflow-wrap:anywhere}.sgp .lvt .lvb{height:20px;min-width:20px;font-size:12px;margin-top:1px}
+/* ══ 유튜브 받기 v2.26.0 ══ */
+.yt{--r:14px}
+.yt .cd{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:0 0 12px}
+.yt .lb{display:block;font-size:15px;font-weight:800;color:var(--fg);margin:0 0 8px}
+.yt .ad{display:flex;gap:8px}.yt .ad input{flex:1;min-width:0;height:48px;box-sizing:border-box;font:inherit;font-size:16px;color:var(--fg);background:var(--bg);border:1px solid color-mix(in srgb,var(--dim) 55%,var(--line));border-radius:11px;padding:0 13px;text-overflow:ellipsis}
+.yt .b{font:inherit;font-size:15px;font-weight:700;min-height:48px;padding:0 15px;border-radius:11px;border:1px solid color-mix(in srgb,var(--dim) 45%,var(--line));background:var(--card);color:var(--fg);white-space:nowrap}
+.yt .b.s{min-height:44px;padding:0 14px}.yt .b.p{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:800;font-size:16px;width:100%;margin-top:12px}
+.yt .hp{font-size:13.5px;line-height:1.5;color:var(--fg2);margin:9px 1px 0;word-break:keep-all}
+.yt .th{position:relative;display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--card2)}.yt .th img{object-fit:cover;display:block;width:100%;height:100%}
+.yt .th em{position:absolute;right:6px;bottom:6px;font-style:normal;font-size:12px;font-weight:700;color:#fff;background:rgba(17,17,17,.82);border-radius:5px;padding:2px 6px}
+.yt .tt{font-size:17px;font-weight:800;line-height:1.4;color:var(--fg);margin:12px 0 3px;word-break:keep-all;overflow-wrap:anywhere}.yt .ch{font-size:14px;color:var(--fg2)}
+.yt .q{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:14px}.yt .q button{font:inherit;font-size:15px;font-weight:700;min-height:46px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:0}
+.yt .q button.on{background:var(--soft);border-color:var(--accent);color:var(--accent);font-weight:800}
+.yt h3{font-size:16px;font-weight:800;color:var(--fg);margin:20px 2px 9px;display:flex;justify-content:space-between;align-items:baseline}.yt h3 small{font-size:13px;font-weight:600;color:var(--fg2)}
+.yt .it{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:0 0 10px;align-items:start}
+.yt .it .th em{right:4px;bottom:4px;font-size:11px;padding:1px 5px}
+.yt .it b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;font-weight:700;line-height:1.4;color:var(--fg);word-break:keep-all}
+.yt .it small{display:block;font-size:13px;color:var(--fg2);margin-top:4px;font-variant-numeric:tabular-nums}
+.yt .it .ac{grid-column:1/-1;display:flex;gap:8px;margin-top:11px}.yt .it .ac .b{flex:1}.yt .it .ac .b.x{flex:none}
+.yt .it .pg{grid-column:1/-1;margin-top:11px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 12px;align-items:center}
+.yt .pg span{font-size:14px;font-weight:700;color:var(--fg);font-variant-numeric:tabular-nums}.yt .pg i{grid-column:1;display:block;height:7px;border-radius:4px;background:var(--card2);overflow:hidden}.yt .pg u{display:block;height:100%;border-radius:4px;background:var(--accent)}
+.yt .pg .b{grid-column:2;grid-row:1/3}.yt .pg.w span{color:var(--fg2)}.yt .pg.w .b{grid-row:1}
+.yt .it .er{grid-column:1/-1;font-size:14px;font-weight:700;color:var(--warn);margin-top:10px;line-height:1.5}
+.yt .b.go{background:var(--soft);border-color:transparent;color:var(--accent);font-weight:800}
+.yt .no{font-size:13px;line-height:1.55;color:var(--fg2);margin:14px 2px 0;word-break:keep-all}
+@media (min-width:640px){.yt .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}.yt h3{margin-top:2px}.wrap.yt{max-width:none;padding-bottom:30px}}
+
+.yt .it{position:relative}.yt .it.hasrm b{padding-right:42px}.yt .it small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.yt .rm{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;color:var(--fg2);display:grid;place-items:center;padding:0}.yt .rm svg{width:21px;height:21px}
+@media (min-width:640px){.yt h3.n2{margin-top:20px}}
+.yt .no{margin-bottom:12px}.yt a.b{display:flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box}.yt .b:disabled,.yt .rm:disabled{opacity:.5}.yt .hp.bad{color:var(--warn);font-weight:700}.yt .hp:empty{display:none}
+.yt .it .nt{grid-column:1/-1;font-size:13px;line-height:1.5;color:var(--fg2);margin-top:9px;word-break:keep-all}.yt .it>div{min-width:0}.yt .pg u{transition:width .4s ease-out}.yt .ad input::placeholder{color:var(--dim);opacity:1}
+.yt :focus-visible{outline:2.5px solid var(--accent);outline-offset:2px}.ytq{font-size:15px;line-height:1.6;color:var(--fg2);margin:4px 0 6px;word-break:keep-all}.ytq b{display:block;font-size:16px;color:var(--fg);margin-bottom:6px;overflow-wrap:anywhere}
+@media (max-width:359px){.yt .it{grid-template-columns:88px minmax(0,1fr)}.yt .q button{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.yt .pg u{transition:none}}
+.yt .pg i.un u{width:34%;transition:none;animation:ytun 1.5s ease-in-out infinite alternate}@keyframes ytun{from{transform:translateX(0)}to{transform:translateX(194%)}}
+@media (prefers-reduced-motion:reduce){.yt .pg i.un u{animation:none;width:100%;opacity:.45}}
 </style>
 </head>
 <body>
@@ -1130,8 +1177,8 @@ textarea.pgli{resize:vertical;min-height:64px}
 
 <script>
 /* ══════════════════════════════════════════════════════════
-   지비스 모바일 | @version 2.25.0
-   수정요약: v2.25.0 «생활기록부» — 누가기록 쓰기·고르기·다듬기, 종합의견, 과세특·자율·동아리·진로를 폰·폴드에서(허브 1.9.0 op 'sg'). 클로드가 쓰는 일은 PC 지비스(2.10.150 이상)가 켜져 있을 때 / v2.24.0 출결 «미인정» — 구분(결석·지각·조퇴·결과)을 고를 수 있게. 시트에는 안 쓰고 허브 작은 값 attlocal 에 «앱에만» 저장(PC 지비스 2.10.122 와 맞춤), 목록에 «앱에만» 표시·고치기·삭제, 월 집계 «정지각» → «지각» / v2.23.0 머리글 «지비스» 옆 버전 알약, 허브 연결 상태 아이콘(초록 점=연결·주황=자료 못 받음·회색=연결 안 됨) / v2.22.2 홈 «앞으로 7일» 요일이 날짜 아래로 떨어지지 않게 / v2.22.1 날짜는 모두 요일과 함께(날짜 입력칸 옆 요일 자동, 앞으로 7일·급식 주 범위·출결 «~까지»·수업 이동 날짜) / v2.22.0 홈 «수업·급식·출결» 카드마다 ‹ 날짜 › 로 하루씩 넘겨 보기(주말 건너뜀, 다른 날이면 «오늘» 단추, 새로 열면 오늘) / 이전 v2.21.0 디자인 점검(12/10) — 홈 «오늘 수업»(시간표만 받은 때)에 교시 시각, 홈 «앞으로 7일» 안의 고치기·지우기 단추 뺌(단추 안 단추), 하단 메뉴 «이름», 급식 점심 없는 날을 한 줄로 묶음, 학사일정 고치기·지우기 36px 선 아이콘·출결 «증빙» 40px, 뒤로 단추 꺾쇠 아이콘, 버전 바닥글 / v2.20.0 문자 문구 — 처음 대상이 «학부모», 학생용 예시 문구를 모두 학부모용으로 옮김(폰마다 한 번) · 새 출결을 저장하면 «학부모님께 문자도 보낼까요?» → 그 학생·학부모 번호·맞는 문구로 문자 문구 화면을 연다 / v2.19.2 새 출결 «언제인가요?» 에 오늘 기준 이번 주 월~금을 모두(오늘 표시) / v2.19.1 예시 문구를 생리통·체험학습·병원진료·전일 병원진료 후 증상 지속으로 인해 가정에서 휴식을 취함 넷으로(폰마다 한 번 바꿔 허브로 맞춤) / v2.19.0 ① 새 출결 적기를 질문 창으로 — 명단 → 날짜 → 어떤 출결(유형 인정·질병·미인정·기타 → 구분 결석·지각·조퇴·결과) → 교시(지각 «몇 교시에 왔나요?»·조퇴 «몇 교시에 나갔나요?», +정문) → 신청사유(내 문구) → 확인, 출결 줄마다 «고치기»(같은 창, 다리 att-edit) ② 하단 메뉴를 옆으로 밀어 숨은 메뉴까지(«더보기» 는 오른쪽 붙박이) / v2.18.2 출결 학생 표시를 «3213 윤라현»(학번 먼저) 꼴로 — 홈·출결 화면 오늘 출결, 출결 목록, 증빙 붙일 줄 고르기 / v2.18.1 차시 목록 — 저장 중엔 위로·아래로·지우기·저장 단추를 막아 두 번 눌러 두 칸 옮겨지던 것 막음 / v2.18.0 체육수업진도 «차시 목록» — 폰에서 차시·수행평가·종목을 넣고 고친다(유형·주제·내용, 위로/아래로, 지우기는 두 번 눌러서). 폰 안 체육수업진도를 1.67.0 → 1.77.0 으로(웹앱과 같은 계산, 전환기보드 가져오기 포함). / v2.17.0 학급 시간표의 바뀐 수업(교체·보강)을 칸 테두리·배경(주황)으로 구분 — 바뀐 과목·교사를 맞바꿈 아이콘과 함께 한 줄로 강조, 원래 과목·교사는 아래 흐린 회색(다리 1.15.1 이 이번 주 실제 시간표를 줌). / v2.16.1 다크 테마에서 입력칸(문자 문구 작성 등) 글자가 검정이라 안 보이던 것 — 입력칸 글자색을 테마색으로, 안내 글자(placeholder)도 보이게. / v2.16.0 넓은 화면(폴드를 펼침·태블릿)의 왼쪽 사이드바에 «더보기» 에 숨어 있던 화면도 모두 펼쳐 보임(좁은 화면은 전처럼 4칸 + 더보기). / v2.15.2 학년 일정 고치기에서 날짜도 바꾼다(날짜 칸 — 바꾸면 그 날짜로 옮기고 확인 체크도 함께). / v2.15.1 학년 일정(학년부 일지) 한 건의 구분·내용·세부사항 고치기 — 일정 줄의 ✏️(허브 1.8.1 · 일지 다리 1.9.0). / v2.15.0 학생기록 — 폰에서 PC 지비스와 같은 학생기록(구글 시트)을 보고·적고·고치고·지운다(반 칩·카테고리 칩·학생 칩, 지우기는 확인 상자, 폴드 펼침은 왼쪽 명단·오른쪽 기록). 허브 op 'rec'(허브 1.8.0). / v2.14.1 학년 시간표 — 처음 열 때 고른 칸이 모든 반 빈 시간이면 가까운 수업 시간으로. / v2.14.0 «체육수업진도» 를 폰 모양으로 — 이번 주·다음 주를 넘겨 가며 표로 보고, 칸을 누르면 수업 메모·차시 배정을 폰에서 바로 한다(계산·저장은 숨겨 둔 진도 웹앱이 한다. 원본 화면은 단추로). «내 시간표» 의 이번 주를 홈의 «오늘 수업» 과 같은 자료(체육수업진도 — 수업이동·보강·대여·학사일정 반영)로 그린다. 컴시간 원본은 단추로 바꿔 볼 수 있다. / v2.13.0 시간표에 «학년 시간표» 탭 — 학년을 고르고 요일×교시 칸을 누르면 그 시간에 그 학년 모든 반의 과목·교과교사가 나온다(학급 시간표와 같은 자료). / v2.12.0 폰에 든 체육수업진도 앱을 1.65.2 → 1.67.0 으로 갈아 끼움(순연·보강 계산이 웹 진도앱과 같아진다). 허브도 calbak 묶음을 받는다. / v2.11.1 보강(진도앱 kind 'cover')을 «대여 · 내어줌» 으로 잘못 보이던 것 — «보강 + 어느 반» 으로 따로 보인다. / v2.11.0 폰에서 학년 일정(학년부 일지) 넣기·지우기 — 허브 op 'plan'(cats·add·del). 지우기는 두 번 눌러야 하고, 시트와 개수가 다르면 건드리지 않는다. / v2.10.2 PC 에서 붙인 증빙이 폰에 늦게 보이던 것 — 목록을 1분만 묵혀 두고 허브도 폴더를 새로 읽게 했다. / v2.10.1 증빙을 받다 늦어지면 한 번 더 해 보고, 그래도 안 되면 «못 받았습니다 — 다시 눌러 보세요» 를 보인다(«받는 중…» 에서 멈추던 것 고침). 기다리는 시간도 넉넉히(미리보기 90초·올리기 3분). / v2.10.0 줄을 못 찾은 증빙을 폰에서 «줄에 붙이기»(허브가 제 이름으로 다시 저장, 큰 것은 줄여서, 옛것은 휴지통). / v2.9.0 폰에서 증빙 올리기(＋ 증빙 — 사진 고르기·찍기·붙여넣기, 1600px JPEG 으로 줄여 보냄) · 큰 사진은 미리보기로 바로 보기 · 줄을 못 찾은 증빙 모아 보기. / v2.8.0 폴드6 — 펼치면 출결이 두 칸(왼쪽 오늘·적기 / 오른쪽 달 목록), 접으면 한 줄. 접었다 펴면 스스로 다시 짜인다. / v2.7.0 출결 증빙서류를 폰에서 바로 봄 — 줄의 «증빙» 단추 → 사진 보기(확대·여러 장 넘기기). PC 가 드라이브에 올린 것을 허브가 대신 읽어 온다. / v2.6.0 홈 오늘 수업에서 수업 메모 쓰기·고치기(웹앱 saveMemo — 진도앱 날짜별 조회와 같은 자료, 저장시각 표시, 저장 실패는 알림). / v2.5.1 홈 오늘 수업에 수업 대여(빌려옴·내어줌)·학사일정 활동 시간(영어듣기평가)·수업이동·밀림 표시. / v2.5.0 홈 — 오늘 수업에 차시 내용·메모(체육수업진도 웹앱을 숨겨서 미리 띄워 계산), 오늘 급식 전체 메뉴+여중/여고 단추, 오늘 출결 먼저(없으면 «모두 왔어요», 출결 화면 맨 위에도). / v2.4.0 반응형 — 폴드 접음(좁은 겉화면)·펼침(넓은 안화면)·태블릿: 640px 이상이면 메뉴가 왼쪽 세로 띠, 홈 카드 두 줄(800px~), 더보기는 가운데 창, 시간표 웹앱도 띠 옆에 맞춰 자리잡고 접었다 펴면 바로 다시 맞춤. / v2.3.0 시간표(체육수업진도)에 확대·축소 + 가로 맞춤·세로 맞춤 단추. / v2.2.0 «시간표» 가 체육수업진도 웹앱(v1.65.2) 그대로 — 시간표·계획 / 날짜별 조회 / 진도표, 편집·저장까지(허브 경유, jd/ 폴더). 컴시간 «내 시간표»·«학급 시간표» 는 같은 화면의 다른 칸으로. / v2.1.0 학사일정에 학년부 일지(학년 일정) 함께 보기 — 학년 켜기·구분 고르기, 홈 «앞으로 7일» 에도. / v2.0.0 «전부» — 혜원이지 모바일의 화면(시간표·급식·학사일정·주간업무·출결·문자 문구·바로가기)을 지비스 전용으로 옮기고 홈을 새로 짬.
+   지비스 모바일 | @version 2.26.0
+   수정요약: v2.26.0 «유튜브 받기» — 주소를 맡기면 PC 지비스(2.10.151 이상)가 받아 학교 OneDrive 에 넣는다(허브 1.10.0 op 'yt'), 유튜브 앱 «공유»로도 받음(manifest share_target) · 누가기록 카드에 제목 대신 적어 둔 글 — 상담 기록은 노션 본문을 읽어 채움(op 'sg' act 'body') / v2.25.0 «생활기록부» — 누가기록 쓰기·고르기·다듬기, 종합의견, 과세특·자율·동아리·진로를 폰·폴드에서(허브 1.9.0 op 'sg'). 클로드가 쓰는 일은 PC 지비스(2.10.150 이상)가 켜져 있을 때 / v2.24.0 출결 «미인정» — 구분(결석·지각·조퇴·결과)을 고를 수 있게. 시트에는 안 쓰고 허브 작은 값 attlocal 에 «앱에만» 저장(PC 지비스 2.10.122 와 맞춤), 목록에 «앱에만» 표시·고치기·삭제, 월 집계 «정지각» → «지각» / v2.23.0 머리글 «지비스» 옆 버전 알약, 허브 연결 상태 아이콘(초록 점=연결·주황=자료 못 받음·회색=연결 안 됨) / v2.22.2 홈 «앞으로 7일» 요일이 날짜 아래로 떨어지지 않게 / v2.22.1 날짜는 모두 요일과 함께(날짜 입력칸 옆 요일 자동, 앞으로 7일·급식 주 범위·출결 «~까지»·수업 이동 날짜) / v2.22.0 홈 «수업·급식·출결» 카드마다 ‹ 날짜 › 로 하루씩 넘겨 보기(주말 건너뜀, 다른 날이면 «오늘» 단추, 새로 열면 오늘) / 이전 v2.21.0 디자인 점검(12/10) — 홈 «오늘 수업»(시간표만 받은 때)에 교시 시각, 홈 «앞으로 7일» 안의 고치기·지우기 단추 뺌(단추 안 단추), 하단 메뉴 «이름», 급식 점심 없는 날을 한 줄로 묶음, 학사일정 고치기·지우기 36px 선 아이콘·출결 «증빙» 40px, 뒤로 단추 꺾쇠 아이콘, 버전 바닥글 / v2.20.0 문자 문구 — 처음 대상이 «학부모», 학생용 예시 문구를 모두 학부모용으로 옮김(폰마다 한 번) · 새 출결을 저장하면 «학부모님께 문자도 보낼까요?» → 그 학생·학부모 번호·맞는 문구로 문자 문구 화면을 연다 / v2.19.2 새 출결 «언제인가요?» 에 오늘 기준 이번 주 월~금을 모두(오늘 표시) / v2.19.1 예시 문구를 생리통·체험학습·병원진료·전일 병원진료 후 증상 지속으로 인해 가정에서 휴식을 취함 넷으로(폰마다 한 번 바꿔 허브로 맞춤) / v2.19.0 ① 새 출결 적기를 질문 창으로 — 명단 → 날짜 → 어떤 출결(유형 인정·질병·미인정·기타 → 구분 결석·지각·조퇴·결과) → 교시(지각 «몇 교시에 왔나요?»·조퇴 «몇 교시에 나갔나요?», +정문) → 신청사유(내 문구) → 확인, 출결 줄마다 «고치기»(같은 창, 다리 att-edit) ② 하단 메뉴를 옆으로 밀어 숨은 메뉴까지(«더보기» 는 오른쪽 붙박이) / v2.18.2 출결 학생 표시를 «3213 윤라현»(학번 먼저) 꼴로 — 홈·출결 화면 오늘 출결, 출결 목록, 증빙 붙일 줄 고르기 / v2.18.1 차시 목록 — 저장 중엔 위로·아래로·지우기·저장 단추를 막아 두 번 눌러 두 칸 옮겨지던 것 막음 / v2.18.0 체육수업진도 «차시 목록» — 폰에서 차시·수행평가·종목을 넣고 고친다(유형·주제·내용, 위로/아래로, 지우기는 두 번 눌러서). 폰 안 체육수업진도를 1.67.0 → 1.77.0 으로(웹앱과 같은 계산, 전환기보드 가져오기 포함). / v2.17.0 학급 시간표의 바뀐 수업(교체·보강)을 칸 테두리·배경(주황)으로 구분 — 바뀐 과목·교사를 맞바꿈 아이콘과 함께 한 줄로 강조, 원래 과목·교사는 아래 흐린 회색(다리 1.15.1 이 이번 주 실제 시간표를 줌). / v2.16.1 다크 테마에서 입력칸(문자 문구 작성 등) 글자가 검정이라 안 보이던 것 — 입력칸 글자색을 테마색으로, 안내 글자(placeholder)도 보이게. / v2.16.0 넓은 화면(폴드를 펼침·태블릿)의 왼쪽 사이드바에 «더보기» 에 숨어 있던 화면도 모두 펼쳐 보임(좁은 화면은 전처럼 4칸 + 더보기). / v2.15.2 학년 일정 고치기에서 날짜도 바꾼다(날짜 칸 — 바꾸면 그 날짜로 옮기고 확인 체크도 함께). / v2.15.1 학년 일정(학년부 일지) 한 건의 구분·내용·세부사항 고치기 — 일정 줄의 ✏️(허브 1.8.1 · 일지 다리 1.9.0). / v2.15.0 학생기록 — 폰에서 PC 지비스와 같은 학생기록(구글 시트)을 보고·적고·고치고·지운다(반 칩·카테고리 칩·학생 칩, 지우기는 확인 상자, 폴드 펼침은 왼쪽 명단·오른쪽 기록). 허브 op 'rec'(허브 1.8.0). / v2.14.1 학년 시간표 — 처음 열 때 고른 칸이 모든 반 빈 시간이면 가까운 수업 시간으로. / v2.14.0 «체육수업진도» 를 폰 모양으로 — 이번 주·다음 주를 넘겨 가며 표로 보고, 칸을 누르면 수업 메모·차시 배정을 폰에서 바로 한다(계산·저장은 숨겨 둔 진도 웹앱이 한다. 원본 화면은 단추로). «내 시간표» 의 이번 주를 홈의 «오늘 수업» 과 같은 자료(체육수업진도 — 수업이동·보강·대여·학사일정 반영)로 그린다. 컴시간 원본은 단추로 바꿔 볼 수 있다. / v2.13.0 시간표에 «학년 시간표» 탭 — 학년을 고르고 요일×교시 칸을 누르면 그 시간에 그 학년 모든 반의 과목·교과교사가 나온다(학급 시간표와 같은 자료). / v2.12.0 폰에 든 체육수업진도 앱을 1.65.2 → 1.67.0 으로 갈아 끼움(순연·보강 계산이 웹 진도앱과 같아진다). 허브도 calbak 묶음을 받는다. / v2.11.1 보강(진도앱 kind 'cover')을 «대여 · 내어줌» 으로 잘못 보이던 것 — «보강 + 어느 반» 으로 따로 보인다. / v2.11.0 폰에서 학년 일정(학년부 일지) 넣기·지우기 — 허브 op 'plan'(cats·add·del). 지우기는 두 번 눌러야 하고, 시트와 개수가 다르면 건드리지 않는다. / v2.10.2 PC 에서 붙인 증빙이 폰에 늦게 보이던 것 — 목록을 1분만 묵혀 두고 허브도 폴더를 새로 읽게 했다. / v2.10.1 증빙을 받다 늦어지면 한 번 더 해 보고, 그래도 안 되면 «못 받았습니다 — 다시 눌러 보세요» 를 보인다(«받는 중…» 에서 멈추던 것 고침). 기다리는 시간도 넉넉히(미리보기 90초·올리기 3분). / v2.10.0 줄을 못 찾은 증빙을 폰에서 «줄에 붙이기»(허브가 제 이름으로 다시 저장, 큰 것은 줄여서, 옛것은 휴지통). / v2.9.0 폰에서 증빙 올리기(＋ 증빙 — 사진 고르기·찍기·붙여넣기, 1600px JPEG 으로 줄여 보냄) · 큰 사진은 미리보기로 바로 보기 · 줄을 못 찾은 증빙 모아 보기. / v2.8.0 폴드6 — 펼치면 출결이 두 칸(왼쪽 오늘·적기 / 오른쪽 달 목록), 접으면 한 줄. 접었다 펴면 스스로 다시 짜인다. / v2.7.0 출결 증빙서류를 폰에서 바로 봄 — 줄의 «증빙» 단추 → 사진 보기(확대·여러 장 넘기기). PC 가 드라이브에 올린 것을 허브가 대신 읽어 온다. / v2.6.0 홈 오늘 수업에서 수업 메모 쓰기·고치기(웹앱 saveMemo — 진도앱 날짜별 조회와 같은 자료, 저장시각 표시, 저장 실패는 알림). / v2.5.1 홈 오늘 수업에 수업 대여(빌려옴·내어줌)·학사일정 활동 시간(영어듣기평가)·수업이동·밀림 표시. / v2.5.0 홈 — 오늘 수업에 차시 내용·메모(체육수업진도 웹앱을 숨겨서 미리 띄워 계산), 오늘 급식 전체 메뉴+여중/여고 단추, 오늘 출결 먼저(없으면 «모두 왔어요», 출결 화면 맨 위에도). / v2.4.0 반응형 — 폴드 접음(좁은 겉화면)·펼침(넓은 안화면)·태블릿: 640px 이상이면 메뉴가 왼쪽 세로 띠, 홈 카드 두 줄(800px~), 더보기는 가운데 창, 시간표 웹앱도 띠 옆에 맞춰 자리잡고 접었다 펴면 바로 다시 맞춤. / v2.3.0 시간표(체육수업진도)에 확대·축소 + 가로 맞춤·세로 맞춤 단추. / v2.2.0 «시간표» 가 체육수업진도 웹앱(v1.65.2) 그대로 — 시간표·계획 / 날짜별 조회 / 진도표, 편집·저장까지(허브 경유, jd/ 폴더). 컴시간 «내 시간표»·«학급 시간표» 는 같은 화면의 다른 칸으로. / v2.1.0 학사일정에 학년부 일지(학년 일정) 함께 보기 — 학년 켜기·구분 고르기, 홈 «앞으로 7일» 에도. / v2.0.0 «전부» — 혜원이지 모바일의 화면(시간표·급식·학사일정·주간업무·출결·문자 문구·바로가기)을 지비스 전용으로 옮기고 홈을 새로 짬.
      ★ 허브 연결(기기 열쇠) · 앱 잠금(지문/숫자 6자리) · 하단 메뉴 4칸+더보기(끌어서 바꾸기) · 이 폰에서 모두 지우기.
      ★ 바깥 글꼴 요청 없음 · 칩·버튼 44px · 선 아이콘만 · 점검(2026-10-13) 지적 사항 반영.
    v1.0.1 점검 반영(어두운 화면 정답·오답 글자 대비, 짝맞추기 단추 이름). v1.0.0 첫 판 — 이름 외우기.
@@ -1141,8 +1188,8 @@ textarea.pgli{resize:vertical;min-height:64px}
    ★ 드롭다운(select)·alert/confirm/prompt 는 쓰지 않는다 — 칩·단추·화면 안 안내로 한다.
    ══════════════════════════════════════════════════════════ */
 
-var VERSION = '2.25.0';
-var DEPLOYED = '2026-12-24 23:20';   /* 배포할 때 «YYYY-MM-DD HH:mm» 로 채운다(버전 바닥글) */
+var VERSION = '2.26.0';
+var DEPLOYED = '2026-12-11 12:56';   /* 배포할 때 «YYYY-MM-DD HH:mm» 로 채운다(버전 바닥글) */
 /* 학급 시간표 «바뀐 수업» 아이콘(맞바꿈 화살표, 32px PNG — 선생님이 고른 그림) */
 var CHG_ICON = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFZUlEQVR42sVXXWxUVRD+Zs7Zbrfd3dpCaaFUxSAmJIYS/gqtrD6IthhCIoutCZiUCD74IEaSqsi6kQAtGkx80SCEqImU9clAeSK6/eNHVuCFKIFIEKGFFrpd6HbZe8/4sFv6D6UoTDK5Nze55/vONzNn5gD/mwUYAOMxGREBRMDjIEHp53QAU1Mk/OoRYQeYACCj6NnC6rruguqdXUB+OQGAz6dH+0NPDMiv4LtGIz67jqtVHr8VOnhm9vTSZTnFpSVos5ONHQd2VVJTuEV8Po1w2Hr4+KZ1Hs0ZgHY//8KcHS1m5TFJVB4RKayq7wHyy4lGKqEnEF8RTF+A/GlPw7YBkQElFLMQ2+ZWdC7EkElCwzZm3vpNngjQ2L5/5wglaPyq+xVCIZtnvFozY8XaPZNmzYZJmrupPkQfKwlv8TPIysuDnTRgzQYMjnyzM9beUL+cqLNZlqZI6PHj+xEKhZA9Y9aa2a9XQ2cgYVtjKkgmATYWQMwwtjCDzLwNmzwR4FB7Q/1yCoebBQEeN4HZfr8AADsdlpUwsPpYwxg1noOAiIaQOAm7sePnfS9JPBh54ENCDIiIQZza3Vg+PDT9JAhIzl1X686cU7aZANH3TbpAKsnOhkKUWkhkwvVjDJRTSfRqB+x47NL9qoBAJAiSAMBPnBKLWDEIBhZExJaxQ8A0WAWxDTI8yor+cz0j8tXHbckzoS0IjJ0DTERGRDzO0vXf6UyH83bkyBrE/uhKdHf32hbY5QWLrcYsVrsPMFbqPQXOVvTKdX1i10etvcf2VBJRjwSDRKOCMxsxxuNa8FZj2eYvy7suXMCp2qoVcuf8QSpYtDB34ct7c4qfKjJJmwZKmQQQELNIvNdRvHR5Vt7MmUj2WnB6dRq8trX36N5KYu4RYxiAGQ0cADyu0ppm34/t4j8t8bk7j1kqd8ErTATiu5yfGOaTAUxNPb1vztneLCuaxVrRJMkXD1yTrMU1LQA8qfUDd5OfhzSS/p0vqjm8aOP28pyiAisRg8NYSWXfPJtnRCaJkUIAeWn2g72TmK4yUafKfa6LtcN2epCMXuno33kFMcfEfMJA0Aw/ipn4swHw97eX5RRNsRI9lnZkabjzC1C8dutuysxKwhga3HZFRJRDSfTy31dunvhlnbnWepxu33CS0urmpag68UVta/y3faOC9y9CRCQi4nGVrmtctHFbeU7RFOtOzNakFCAAa0BlAhgj50kB8R6gKfj2oXjbt6/BPWuye/6y761EItF3dPcaIoqJbBkBnlIgECAJBr1Zi2sOLXxvW9kQ8DRFYwnsmLlHySlbabAzJy8rDoB6z3fe+vVcRX9vEBEaDTyVA8GgcZS88em8d7eV5UyfcmcI+KAGQ6xoLIcCQcDG2AYAVu3frxAQRkA43S3HJK8BQLmyn3TnF8BOgMD8sKNCqm+sJjOeP1gA6jvTtPXUnroeEBysyMjw01YEYsw9HBAx6eUezJgQIOo9f6q9oa7i5Nf1PWDwEBICkCY43GwcbrZH80wvLO1kiNX3wCOeBoJGfD5NTeG29oYdFRHQ4XnvbPIyyBjLsHIw4jduIHr5LybtwGjqKAerznNncfvinz8AQHD1anrQERpIkbBEcpcUVn14eP6GTV6TNEa7GJdaW/h0cH0dsnN+B4wCzKD4kgBM6O64COvi8f6xbWI55PPpVBrlLimsqo9WHhFZeVQSJXWtRrtLfHyPYZSGb2j8IRhk4bB1Nxz7t1dEbPvwkg9qvdqVDcvuy/P5fDrscinE4/aIlcJTBAjZ/839YrAS1Z93FlbXR5ExbRYN3PkehflVulkXpq9ZE5L4YY0Hz5aP66bL/6fs/wLNg4T9objaQAAAAABJRU5ErkJggg==';
 /* ── 테마 — auto · light · dark. 고른 것은 이 폰에만 기억한다 ── */
@@ -1222,7 +1269,7 @@ function hubCut(msg) {
   LS.del('dkey'); HUB.key = ''; D = null; LS.del('cache'); LS.del('cacheAt'); LS.del('gpc'); GP.grades = null; GP.fresh = false;
   PAIR.err = msg || ''; PAIR.step = 'ask';
   if (typeof wipeMem === 'function') wipeMem();
-  sgWipe(true);      // 저장하지 않은 생활기록부 글까지
+  sgWipe(true); ytWipe(true);      // 저장하지 않은 생활기록부 글까지
   VIEW = 'pair'; draw();
 }
 
@@ -1357,7 +1404,7 @@ function lockStart() {         // 앱을 열 때 — 연결된 폰이면 잠금(
 }
 function lockNow() { if (!HUB.key || !lockCfg() || LOCK.flow) return; wipeMem(); lockFlow('unlock', 'pin'); lockBioAuto(); }
 function wipeMem() {           // 잠기면 메모리의 학생 자료부터 치운다(사진·출결·연락처·수업진도 웹앱·학생기록)
-  try { recWipe(); sgWipe(false); } catch (e) { /* 아직 안 만든 것이 있어도 괜찮다 */ }
+  try { recWipe(); sgWipe(false); ytWipe(false); } catch (e) { /* 아직 안 만든 것이 있어도 괜찮다 */ }
   try { jdDestroy(); JDT.records = {}; JDT.rec = ''; JDT.day = ''; MEMO.key = ''; MEMO.text = ''; MEMO.busy = false; MEMO.err = ''; MEMO.lessons = {}; } catch (e) { /* */ }
   try {
     ATT.rows = null; ATT.roster = null; ATT.form = null; ATT.last = null; ATT.me = null; ATT.st = 'idle'; ATT.busy = false;
@@ -1368,7 +1415,7 @@ function wipeMem() {           // 잠기면 메모리의 학생 자료부터 치
 }
 function lockDone() {          // 열림 — 자료를 새로 받는다
   LOCK.flow = null; LOCK.on = false; LOCK.buf = ''; LOCK.err = ''; VIEW = (VIEW === 'pair') ? 'home' : VIEW;
-  histReset(); draw(); load(); kvPull();
+  histReset(); draw(); load(); kvPull(); ytShareGo();
 }
 
 /* ── 지문 ── */
@@ -1579,6 +1626,7 @@ function chgRowHtml(jt, tc, x, c, st, timeTxt) {
 }
 /* 선 아이콘(24×24, 선 굵기 1.8) — 이모지 대신. 색은 글자색을 따라간다 */
 var LINE_IC = {
+  yt: '<rect x="2.8" y="5" width="18.4" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z"/>',
   phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>',
   sms: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h5"/>',
   contact: '<path d="M16 2v2"/><path d="M7 22v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/><path d="M8 2v2"/><circle cx="12" cy="11" r="3"/><rect x="3" y="4" width="18" height="18" rx="2"/>',
@@ -4719,16 +4767,52 @@ function sgAll(sid) {
   ['1-1', '1-2', '2-1', '2-2'].forEach(function (s) { var it = g[s]; if (it) add({ key: 'n' + sid + '_' + s, slot: s, date: it.date || '', kind: '작성실', o: it.text, st: it.text }); });
   d.recs.forEach(function (r) {
     if (r.sid !== sid || SG.ix.lk[r.id]) return;
-    if (r.kind === '누가기록') add({ key: r.id, own: true, date: r.date, kind: r.kind, src: r.src, o: r.text, st: r.text }); else add({ key: r.id, date: r.date, kind: r.kind, src: r.src, o: r.o || r.text, nu: r.nu || '' });
+    if (r.kind === '누가기록') add({ key: r.id, own: true, date: r.date, kind: r.kind, src: r.src, o: r.need ? '' : r.text, st: r.need ? '' : r.text, rd: r.need, tl: r.tl }); else add({ key: r.id, date: r.date, kind: r.kind, src: r.src, o: r.need ? '' : r.o || r.text, nu: r.nu || '', rd: r.need, tl: r.tl, only: r.only });
   });
   return a.sort(function (x, y) { return (x.date || '0') > (y.date || '0') ? -1 : (x.date || '0') < (y.date || '0') ? 1 : 0; });
 }
+/* 기록 글 자리 — 제목이 아니라 적어 둔 글. 칸이 빈 노션 기록(상담)은 본문을 읽어 이 자리만 갈아 끼운다(PC views.js hbwBodies 와 같다) */
+function sgOIn(x) {
+  var tl = String(x.tl || '').replace(/^\d{4}\s*[가-힣]{0,5}\s*·\s*/, '');
+  return x.rd === 1 ? '<i class="rdg">노션에서 내용을 읽는 중이에요</i>' : x.rd ? esc(tl) + '<i class="rdg"> · 내용은 읽지 못했어요</i>' : x.only ? esc(x.o) + '<i class="rdg"> · 제목만 있는 기록이에요</i>' : esc(x.o);
+}
+function sgBodies() {
+  var d = SG.d, g = SG.gen, all = d.recs.filter(function (r) { return r.need === 1; }), again = {}; d.bt = all.length; if (!d.bt) return;
+  var next = function () {
+    if (g !== SG.gen || SG.d !== d) return;
+    var w = all.filter(function (r) { return r.need === 1; }), rank = function (r) { return (sgIsHb() && SG.nt === 'nu' && SG.vs === 'day' ? r.date === SG.day : r.sid === SG.sid) ? 0 : again[r.id] ? 3 : sgClsOf(r.sid) === SG.cls ? 1 : 2; };
+    sgBdPaint(); if (!w.length) return;
+    var ids = w.map(function (r, i) { return [rank(r), i, r.id]; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).slice(0, 6).map(function (a) { return a[2]; });
+    var end = function (v) { ids.forEach(function (id) { sgBody(SG.ix.id[id], (v || {})[id], again); }); next(); };
+    hubPost('sg', { act: 'body', ids: ids }, 60000).then(function (j) { if (g === SG.gen && SG.d === d) end(j && j.ok && j.v); }).catch(function () { if (g === SG.gen && SG.d === d) end(null); });
+  };
+  next();
+}
+function sgBody(r, b, again) {
+  if (!r || r.need !== 1) return;
+  if (!b || b.err) { if (again[r.id]) { r.need = 2; r.o = r.text; } else again[r.id] = 1; }      // 한 번은 다시 읽어 본다
+  else { var t = b.nu || b.note || ''; r.need = 0; if (t) { r.o = r.text = t; r.bn = b.nu || ''; } else { r.o = r.tl || r.text; r.only = 1; } }
+  if (r.need === 1) return; var h = sgOIn({ rd: r.need, tl: r.tl || r.text, only: r.only, o: r.o });
+  document.querySelectorAll('[data-sgo]').forEach(function (e) { if (e.dataset.sgo === r.id) e.innerHTML = h; });
+}
+function sgBdV() { var t = SG.d.bt || 0, a = SG.d.recs.filter(function (r) { return r.need === 1; }).length; return { on: a > 0, t: '노션 글을 읽는 중 · 전체 ' + t + '건 중 ' + (t - a) + '건', p: t ? Math.round((t - a) * 100 / t) : 100 }; }
+function sgBdHtml() { var v = sgBdV(); return '<div class="sgpg" id="sgBd" role="progressbar" aria-label="노션 글 읽기" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + v.p + '"' + (v.on ? '' : ' hidden') + '><b>' + v.t + '</b><i><u style="width:' + v.p + '%"></u></i></div>'; }
+function sgBdPaint() { var e = document.getElementById('sgBd'); if (!e) return; var v = sgBdV(); e.hidden = !v.on; e.setAttribute('aria-valuenow', v.p); e.firstChild.textContent = v.t; e.querySelector('u').style.width = v.p + '%'; }
 function sgRows(sid) { var g = sgRange(); return sgAll(sid).filter(function (x) { return x.date ? x.date >= g[0] && x.date <= g[1] : sgSem() === 'y' || (x.slot || '')[0] === sgSem(); }); }
 function sgFind(sid, key) { return SG.d ? sgAll(sid).filter(function (x) { return x.key === key; })[0] : null; }
 function sgHas(x) { return !!sgTrim(x.text); }
 function sgTidy() { if (!SG.d) return; Object.keys(SG.np).forEach(function (k) { var x = sgFind(SG.np[k].sid, k); if (!x || !x.un) delete SG.np[k]; }); }
 function sgHbRecs(sid) { var g = sgRange(); return SG.d.recs.filter(function (x) { return x.sid === sid && !SG.ix.lk[x.id] && x.date >= g[0] && x.date <= g[1]; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; }); }
 function sgHbOn(sid) { return sgHbRecs(sid).filter(function (x) { return !SG.off[x.id]; }); }
+/* v2.26.0 특성 상·중·하 — 몇 개씩인지, 고른 것이 어느 단계인지(2026-12-25). 선생님이 직접 넣은 것은 단계가 없어 «직접» */
+var SG_LV = [['상', 'lvq1'], ['중', 'lvq2'], ['하', 'lvq3'], ['직접', 'lvq4']], SG_CK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.6l3.2 3.2L13 4.8"/></svg>';
+function sgLvOf(x) { return x.mine ? '직접' : x.lv || '상'; }
+function sgTLv(id) { var r = ''; ((SG.d && SG.d.groups) || []).forEach(function (g) { g.items.forEach(function (x) { if (x.id === id) r = sgLvOf(x); }); }); return r; }
+function sgLvN(ids) { var o = {}; ids.forEach(function (id) { var l = sgTLv(id); if (l) o[l] = (o[l] || 0) + 1; }); return o; }
+function sgLvB(l, t) { return '<i class="lvb ' + l[1] + '">' + l[0] + (t === undefined ? '' : ' ' + t) + '</i>'; }
+function sgLvG(items, ids) { var n = sgLvN(items.filter(function (x) { return ids.indexOf(x.id) >= 0; }).map(function (x) { return x.id; })); return SG_LV.filter(function (l) { return n[l[0]]; }).map(function (l) { return sgLvB(l, n[l[0]]); }).join(''); }
+function sgLvFt(ids) { var n = sgLvN(ids); return ids.length + ' / ' + SG.d.max + '개' + SG_LV.filter(function (l) { return l[1] !== 'lvq4' || n[l[0]]; }).map(function (l) { return '<span>' + sgLvB(l) + (n[l[0]] || 0) + '</span>'; }).join(''); }
+function sgLvT(ids) { return '<span class="lvt">' + SG_LV.map(function (l) { var a = ids.filter(function (id) { return sgTLv(id) === l[0]; }); return a.length ? '<span>' + sgLvB(l) + '<span>' + a.map(function (id) { return esc(sgTName(id)); }).join(' · ') + '</span></span>' : ''; }).join('') + '</span>'; }
 function sgTName(id) { var g = (SG.d && SG.d.groups) || []; for (var i = 0; i < g.length; i++) for (var j = 0; j < g[i].items.length; j++) if (g[i].items[j].id === id) return g[i].items[j].t; return ''; }
 /* 날짜별 — 이 반에 기록이 있는 날(새것부터) */
 function sgDays(all) { var o = {}; sgList().forEach(function (s) { (all ? sgAll : sgRows)(s.sid).forEach(function (x) { if (x.date) (o[x.date] = o[x.date] || []).push(x); }); }); return o; }
@@ -4777,7 +4861,7 @@ function sgLoad() {
     ['hb', 'ng', 'nk', 't', 'm', 'nuMore'].forEach(function (k) { j[k] = j[k] || {}; }); SG.d = j; sgIndex();
     var c = sgClasses(); if (c.indexOf(SG.cls) < 0) { var m = (HUB.cfg && HUB.cfg.cls) || ''; SG.cls = c.indexOf(m) >= 0 ? m : c[0] || ''; }
     Object.keys(SG.dr).forEach(function (r) { if (/^hb:/.test(r) && SG.dr[r].t === sgSaved(r)) delete SG.dr[r]; });
-    sgTidy(); sgDraw();
+    sgTidy(); sgBodies(); sgDraw();      // 건수를 먼저 세어야 막대가 0 에서 시작한다
   }).catch(function (e) { if (g !== SG.gen) return; SG.busy = ''; sgFail(SG, null, e); sgDraw(); });
 }
 function sgShLoad(gid) {
@@ -4838,10 +4922,10 @@ function sgAsk(k, ref, a) {
   }).catch(function (e) { if (g !== SG.gen) return; delete SG.jb[ref]; SG.er[ref] = '맡기지 못했어요 — ' + sgMsg(null, e); sgDraw(); });
 }
 function sgWrite(ref) {
-  if (/^nu:/.test(ref)) { var x = sgFind(ref.slice(3, 7), ref.slice(8)); if (!x) return; var raw = !(x.own || x.slot); sgAsk('nu', ref, { id: x.key, src: raw ? x.src : '', kind: x.kind, o: raw ? x.o : '', nu: x.nu || '', text: x.text }); return; }
+  if (/^nu:/.test(ref)) { var x = sgFind(ref.slice(3, 7), ref.slice(8)); if (!x) return; var raw = !(x.own || x.slot); sgAsk('nu', ref, { id: x.key, src: raw ? x.src : '', kind: x.kind, o: raw ? x.o : '', tl: raw ? x.tl || '' : '', nu: x.nu || '', text: x.text }); return; }
   if (/^f:/.test(ref)) { if (!sgTrim(SG.fm.text)) { SG.fm.err = '내용을 먼저 적어 주세요'; draw(); return; } SG.fm.err = ''; sgAsk('nu', ref, { id: '', src: '', kind: '행발', o: SG.fm.text, nu: '', text: SG.fm.nu || '' }); return; }
   if (/^hb:/.test(ref)) {
-    var sid = ref.slice(3), it = sgHbOn(sid).map(function (r) { return { src: r.kind, text: r.text }; });
+    var sid = ref.slice(3), it = sgHbOn(sid).map(function (r) { return { src: r.kind, text: String(r.text || '').slice(0, 600), id: r.need ? r.id : '' }; });
     if (!it.length && !((SG.d.t[sid] || {}).ids || []).length && !(SG.d.m[sid] || {}).t) { SG.er[ref] = '학생 특성을 고르거나 누가기록·메모를 먼저 적어 주세요'; draw(); return; }
     sgAsk('hb', ref, { sid: sid, items: it, avoid: sgTrim(sgText(ref)) }); return;
   }
@@ -4881,7 +4965,7 @@ function sgSave() {
 function sgSaveNu() {
   var items = [], sent = {}; Object.keys(SG.np).forEach(function (k) {
     var x = sgFind(SG.np[k].sid, k); if (!x) return; sent[k] = x.text;
-    items.push({ key: k, sid: x.sid, date: x.date, on: x.on, tx: x.on && sgTrim(x.text) !== sgTrim(x.st), text: x.text, was: x.st, pid: x.pid, own: !!x.own, slot: x.slot || '' });
+    items.push({ key: k, sid: x.sid, date: x.date, on: x.on, tx: x.on && sgTrim(x.text) !== sgTrim(x.st), text: x.text, was: x.st, pid: x.pid, own: !!x.own, slot: x.slot || '', tl: x.own ? x.tl || '' : '' });
   });
   if (!items.length) return;
   sgSend('nu-save', { items: items }, function (j) {
@@ -4957,7 +5041,7 @@ function sgTa(ref, text, rows, ph, lab) { return '<textarea rows="' + rows + '" 
 function sgCard(x, day) {
   var ref = 'nu:' + x.sid + ':' + x.key, has = sgHas(x), who = day ? esc(sgNm(x.sid)) + ' <small>' + x.sid + '</small>' : x.date ? sgMd(x.date) + ' <small>' + sgWd(x.date) + '</small>' : (x.slot || '').charAt(0) + '학기 <small>날짜 없음</small>';
   return '<div class="rk' + (x.on ? ' on' : '') + (x.un ? ' un' : '') + '" data-ck="' + esc(ref) + '"><button type="button" class="h" data-sg="' + esc('tog|' + ref) + '" aria-pressed="' + x.on + '"><i class="bx"></i><span class="d">' + who + '<em class="src">' + (x.src === 'no' ? '노션' : '학생수첩') + ' · ' + esc(x.kind) + '</em></span>' + sgBadge(x)
-    + (x.on && (x.own || x.slot) ? '' : '<span class="o">' + esc(x.o) + '</span>') + '</button>'
+    + (x.on && (x.own || x.slot || (!x.rd && sgTrim(x.text) === sgTrim(x.o))) ? '' : '<span class="o" data-sgo="' + esc(x.key) + '">' + sgOIn(x) + '</span>') + '</button>'
     + (x.on ? '<div class="b"><span class="lb">나이스에 넣을 누가기록</span>' + sgTa(ref, x.text, 2, '여기에 바로 쓰거나 아래 단추를 눌러요', '나이스에 넣을 누가기록') + '<div class="nts">' + sgNotes(ref, x.text, x.old, x.st) + '</div><div class="rw"><span class="cn">' + x.text.length + '자</span><span class="sp"></span>' + '<span class="acts">' + sgUndoB(ref, x.un && x.text !== x.st, x.st) + sgAi(ref, has) + '</span></div></div>'
       : SG.er[ref] ? '<div class="b">' + sgNotes(ref, '', false, '') + '</div>' : '') + '</div>';
 }
@@ -4966,7 +5050,7 @@ function sgBig(ref, cap, rows) {      // 종합의견·시트 글 카드
   return '<div class="rk on' + (un ? ' un' : '') + '" data-ck="' + esc(ref) + '"><div class="b"><div class="rw" style="margin:0 0 9px"><span class="cap">' + cap + '</span><span class="sp"></span><span class="st ' + (un ? 'wa">저장 전' : sgTrim(sv) ? 'ok">저장됨' : 'no">글 없음') + '</span></div>'
     + sgTa(ref, t, rows, '여기에 바로 쓰거나 아래 단추를 눌러요', cap) + '<div class="nts">' + sgNotes(ref, t, sgOld(ref), sv) + '</div><div class="rw"><span class="cn' + (by > lim ? ' ov' : '') + '">' + t.length + '자 · ' + by + ' / ' + lim + '바이트</span><span class="sp"></span>' + '<span class="acts">' + sgUndoB(ref, un, sv) + sgAi(ref, !!sgTrim(t)) + '</span></div></div></div>';
 }
-function sgKv(list) { return '<div class="rk"><div class="kv">' + list.map(function (r) { return '<b>' + r[0] + '</b><span class="v' + (r[1] ? '' : ' no') + '">' + (r[1] ? esc(r[1]) : r[2]) + '</span>' + sgB(r[3], r[4], '', ' aria-label="' + r[0] + ' ' + r[4] + '"'); }).join('<i></i>') + '</div></div>'; }
+function sgKv(list) { return '<div class="rk"><div class="kv">' + list.map(function (r) { return '<b>' + r[0] + '</b><span class="v' + (r[1] ? '' : ' no') + '">' + (r[1] ? r[5] || esc(r[1]) : r[2]) + '</span>' + sgB(r[3], r[4], '', ' aria-label="' + r[0] + ' ' + r[4] + '"'); }).join('<i></i>') + '</div></div>'; }
 var SG_FOOT = function (re, at) { return '<p class="pcl">나이스에 넣기는 PC 지비스에서 해요.</p>' + (at ? '<p class="pcl" style="margin-top:0">' + sgAt(at) + '에 불러왔어요 ' + sgB(re, '다시 불러오기', 'linkbtn') + '</p>' : ''); };
 
 /* 지금 화면에 무엇이 떠 있나 — 왼쪽 명렬·아래 막대가 함께 쓴다 */
@@ -5010,11 +5094,11 @@ function viewSg() {
   h += '<div class="two"><div class="lst" id="sgLst">' + sgLstHtml(c) + '</div><div><div class="sum" id="sgSum"><b>' + esc(c.t) + '</b>' + esc(c.sub) + '</div>';
   if (nu) {
     var rows = day ? sgDays()[SG.day] || [] : SG.sid ? sgRows(SG.sid) : [];
-    h += (SG.d.noErr ? '<p class="pcl" style="margin-top:0">노션 기록을 확인하지 못해 학생수첩에 있는 것만 보여요.</p>' : '') + (rows.length ? rows.map(function (x) { return sgCard(x, day); }).join('') : '<div class="sgst" style="margin-bottom:10px">' + (day ? '이 날짜에는 아직 기록이 없어요' : '이 학기에 쓴 기록이 없어요') + '</div>')
+    h += (SG.d.noErr ? '<p class="pcl" style="margin-top:0">노션 기록을 확인하지 못해 학생수첩에 있는 것만 보여요.</p>' : '') + sgBdHtml() + (rows.length ? rows.map(function (x) { return sgCard(x, day); }).join('') : '<div class="sgst" style="margin-bottom:10px">' + (day ? '이 날짜에는 아직 기록이 없어요' : '이 학기에 쓴 기록이 없어요') + '</div>')
       + sgB('new', day ? '+ 이 날짜에 학생 더하기' : '+ 누가기록 쓰기', 'bt add') + SG_FOOT('load', SG.d.at);
   } else if (hb) {
     var sid = SG.sid, t = ((SG.d.t[sid] || {}).ids || []).map(sgTName).filter(Boolean).join(' · '), n = sgHbOn(sid).length, all = sgHbRecs(sid).length;
-    if (sid) h += sgKv([['학생 특성', t, '아직 고르지 않았어요', 'pop|tr', '고르기'], ['누가기록', n ? '고른 ' + n + '건' : '', all ? '고른 기록이 없어요' : '이 학기에 쓴 기록이 없어요', 'pop|recs', '보기'], ['교사 메모', (SG.d.m[sid] || {}).t || '', '아직 적지 않았어요', 'pop|memo', '고치기']]) + sgBig('hb:' + sid, '종합의견', 6);
+    if (sid) h += sgKv([['학생 특성', t, '아직 고르지 않았어요', 'pop|tr', '고르기', sgLvT((SG.d.t[sid] || {}).ids || [])], ['누가기록', n ? '고른 ' + n + '건' : '', all ? '고른 기록이 없어요' : '이 학기에 쓴 기록이 없어요', 'pop|recs', '보기'], ['교사 메모', (SG.d.m[sid] || {}).t || '', '아직 적지 않았어요', 'pop|memo', '고치기']]) + sgBig('hb:' + sid, '종합의견', 6);
     h += SG_FOOT('load', SG.d.at);
   } else {
     var r = c.row; if (r) {
@@ -5057,10 +5141,10 @@ function sgPopHtml() {
     t = '학생 고르기'; b = '<div class="chips">' + sgClasses().map(function (c2) { return chip(c2 === p.cls, 'pcls|' + c2, c2); }).join('') + '</div><div style="margin:10px 0 18px">' + sgList(p.cls).map(function (s2) { return '<button type="button" class="pk' + (SG.fm && s2.sid === SG.fm.sid ? ' cur' : '') + '" data-sg="fsid|' + s2.sid + '"><span>' + (+s2.sid.slice(2)) + ' ' + esc(s2.name) + '</span></button>'; }).join('') + '</div>';
   } else if (p.k === 'cal') { t = '날짜 고르기'; b = sgCalHtml(p); }
   else if (p.k === 'tr') {
-    t = sgNm(SG.sid) + ' 학생 특성'; b = SG.d.groups.length ? SG.d.groups.map(function (g) { return g.items.length ? '<h4>' + esc(g.g) + '</h4><div class="chips">' + g.items.map(function (x) { return chip(p.ids.indexOf(x.id) >= 0, 'trt|' + x.id, esc(x.t)); }).join('') + '</div>' : ''; }).join('') : '<div class="sgst">특성 목록이 아직 안 왔어요. PC 지비스를 한 번 켜 주세요</div>';
-    b += '<div class="ft"><span id="sgTrN">' + p.ids.length + ' / ' + SG.d.max + '개</span><span class="sp"></span>' + sgB('trs', '저장', 'bt p') + '</div>';
+    t = sgNm(SG.sid) + ' 학생 특성'; b = SG.d.groups.length ? SG.d.groups.map(function (g, gi) { return g.items.length ? '<h4>' + esc(g.g) + '<span class="lvc" data-lvg="' + gi + '">' + sgLvG(g.items, p.ids) + '</span></h4>' + SG_LV.map(function (l) { var a = g.items.filter(function (x) { return sgLvOf(x) === l[0]; }); return a.length ? '<div class="lvr ' + l[1] + '" role="group" aria-label="' + esc(g.g) + ' ' + l[0] + '">' + sgLvB(l) + '<div class="chips">' + a.map(function (x) { return chip(p.ids.indexOf(x.id) >= 0, 'trt|' + x.id, SG_CK + esc(x.t)); }).join('') + '</div></div>' : ''; }).join('') : ''; }).join('') : '<div class="sgst">특성 목록이 아직 안 왔어요. PC 지비스를 한 번 켜 주세요</div>';
+    b += '<div class="ft"><span id="sgTrN" class="n">' + sgLvFt(p.ids) + '</span><span class="sp"></span>' + sgB('trs', '저장', 'bt p') + '</div>';
   } else if (p.k === 'recs') {
-    t = '종합의견에 넣을 누가기록'; b = sgHbRecs(SG.sid).map(function (x) { return pk(!SG.off[x.id], 'rec|' + x.id, '<small>' + sgMd(x.date) + ' ' + sgWd(x.date) + ' · ' + esc(x.kind) + '</small>' + esc(x.text)); }).join('') || '<div class="sgst">이 학기에 쓴 기록이 없어요</div>'; b += '<div class="ft"><span class="sp"></span>' + sgB('x', '닫기', 'bt') + '</div>';
+    t = '종합의견에 넣을 누가기록'; b = sgHbRecs(SG.sid).map(function (x) { return pk(!SG.off[x.id], 'rec|' + x.id, '<small>' + sgMd(x.date) + ' ' + sgWd(x.date) + ' · ' + esc(x.kind) + '</small><span data-sgo="' + esc(x.id) + '">' + sgOIn({ rd: x.need, tl: x.tl, only: x.only, o: x.text }) + '</span>'); }).join('') || '<div class="sgst">이 학기에 쓴 기록이 없어요</div>'; b += '<div class="ft"><span class="sp"></span>' + sgB('x', '닫기', 'bt') + '</div>';
   } else if (p.k === 'memo') { t = '교사 메모'; b = '<textarea rows="5" maxlength="400" data-sgt="memo" aria-label="교사 메모" placeholder="글에 꼭 넣고 싶은 것을 적어요">' + esc(p.t) + '</textarea><div class="ft"><span class="sp"></span>' + sgB('memos', '저장', 'bt p') + '</div>'; }
   else if (p.k === 'act') {
     var no = sgSel().no, off = sgMeta(no).off || []; t = '넣을 활동'; b = sgActs(no).map(function (a) { return pk(off.indexOf(a.key) < 0, 'actt|' + a.key, esc(a.name)); }).join('') || '<div class="sgst">' + (SG.area === 'dg' ? '시트에 활동이 없어요. 아래에 적어 더해 주세요' : no.charAt(0) + '학년에서 한 활동을 적어 더해 주세요. 한 번 더하면 같은 학년 학생에게 모두 보여요') + '</div>';
@@ -5110,12 +5194,12 @@ function sgDo(v) {
   else if (a === 'clear') { var fr = 'f:' + SG.fm.id, jw = SG.jb[fr]; delete SG.jb[fr]; delete SG.prev[fr]; delete SG.er[fr]; if (jw && jw.id) hubPost('sg', { act: 'job-del', ids: [jw.id] }, 40000).catch(function () { /* */ }); SG.fm = { id: Math.random().toString(36).slice(2, 10), sid: SG.fm.sid, date: SG.fm.date, text: '', nu: '', err: '', busy: false }; sgClose(); }
   else if (a === 'tog') {
     var sid = x.slice(3, 7), k = x.slice(8), r = sgFind(sid, k); if (!r || SG.saving || SG.jb[x]) return; var q = { sid: sid, on: !r.on }; delete SG.er[x]; SG.note = null;
-    if (q.on) { if (SG.back[k] !== undefined) { q.text = SG.back[k]; q.b = r.st; } } else if ((SG.np[k] || {}).text !== undefined) SG.back[k] = SG.np[k].text;      // 풀었다 다시 골라도 쓰던 글이 돌아온다
+    if (q.on) { if (SG.back[k] !== undefined) { q.text = SG.back[k]; q.b = r.st; } else if (!sgTrim(r.st) && !r.own && (SG.ix.id[k] || {}).bn) { q.text = SG.ix.id[k].bn.slice(0, 600); q.b = r.st; } } else if ((SG.np[k] || {}).text !== undefined) SG.back[k] = SG.np[k].text;      // 풀었다 다시 골라도 쓰던 글이 돌아온다
     SG.np[k] = q; sgTidy();
   }
   else if (a === 'undo') { var t; if (SG.prev[x] !== undefined) { t = SG.prev[x]; delete SG.prev[x]; } else t = /^nu:/.test(x) ? (sgFind(x.slice(3, 7), x.slice(8)) || {}).st : sgSaved(x); if (/^f:/.test(x)) SG.fm.nu = t; else sgSetDr(x, t); }
   else if (a === 'take') { delete SG.er[x]; delete SG.prev[x]; if (/^nu:/.test(x)) { delete SG.np[x.slice(8)]; } else delete SG.dr[x]; }
-  else if (a === 'trt') { m = p.ids.indexOf(x); if (m >= 0) p.ids.splice(m, 1); else if (p.ids.length >= SG.d.max) { toast('특성은 ' + SG.d.max + '개까지 고를 수 있어요'); return; } else p.ids.push(x); sgPop('[data-sg="trt|' + x + '"]', m < 0); if ($('sgTrN')) $('sgTrN').textContent = p.ids.length + ' / ' + SG.d.max + '개'; return; }
+  else if (a === 'trt') { m = p.ids.indexOf(x); if (m >= 0) p.ids.splice(m, 1); else if (p.ids.length >= SG.d.max) { toast('특성은 ' + SG.d.max + '개까지 고를 수 있어요'); return; } else p.ids.push(x); sgPop('[data-sg="trt|' + x + '"]', m < 0); if ($('sgTrN')) $('sgTrN').innerHTML = sgLvFt(p.ids); [].forEach.call(document.querySelectorAll('.sgs [data-lvg]'), function (e) { e.innerHTML = sgLvG(SG.d.groups[+e.dataset.lvg].items, p.ids); }); return; }
   else if (a === 'trs') { var s1 = SG.sid, o1 = SG.d.t[s1]; if (p.ids.length) SG.d.t[s1] = { ids: p.ids.slice() }; else delete SG.d.t[s1]; delete SG.er['hb:' + s1]; sgPut({ act: 'mark', items: [{ f: 't', k: s1, v: p.ids }] }, function () { if (SG.d) { if (o1) SG.d.t[s1] = o1; else delete SG.d.t[s1]; } }); sgClose(); }
   else if (a === 'rec') { if (SG.off[x]) delete SG.off[x]; else SG.off[x] = 1; sgPop('[data-sg="rec|' + x + '"]', !SG.off[x]); p.ch = 1; return; }
   else if (a === 'memos') {
@@ -5163,6 +5247,151 @@ function sgWire(o) {
   if (!sgHere()) return; sgSize(); var s = document.querySelector('.sgs'), l = $('sgLst'); if (s && o && o.sy) s.scrollTop = o.sy; if (l && o) l.scrollTop = o.ly;
   if (o && o.r) { var t = [].filter.call(APP.querySelectorAll('[data-sgt]'), function (e) { return e.dataset.sgt === o.r; })[0]; if (t) { t.focus({ preventScroll: true }); try { t.setSelectionRange(o.a, o.b); } catch (e) { /* */ } } }
   sgEnsure();
+}
+
+/* ══ 유튜브 받기 — v2.26.0 (2026-12-25, 허락받은 그림 그대로) ══
+   폰은 주소만 맡긴다 → 허브 op 'yt' → PC 지비스가 받아 학교 OneDrive «지비스폰 영상» 에 → 폰은 OneDrive 주소로 연다.
+   ★ 목록은 #ytL 만, 미리보기는 #ytP 만 갈아 끼운다 — 주소를 적는 칸은 다시 그리지 않는다(한글·커서).
+   ★ 유튜브 앱의 «공유» 로 들어온 주소는 칸에 넣기만 한다. 받기는 언제나 사람이 누른다. */
+var YT = { url: '', id: '', q: LS.get('ytq', '720'), meta: {}, L: null, root: '', pc: '', able: true, err: '', tm: 0, busy: {}, pop: null, share: '', sig: '', gen: 0 };
+var YT_Q = [['1080', '1080p'], ['720', '720p'], ['480', '480p'], ['audio', '소리만']];
+if (!YT_Q.some(function (q) { return q[0] === YT.q; })) YT.q = '720';
+var YT_RM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.8h5V7M6.5 7l.9 12.2h9.2L17.5 7M10.3 10.8v4.8M13.7 10.8v4.8"/></svg>';
+function ytHere() { return VIEW === 'yt' && !LOCK.flow && !!HUB.key; }
+function ytWipe(all) { YT.gen++; clearTimeout(YT.tm); YT.tm = 0; YT.L = null; YT.sig = ''; YT.err = ''; YT.busy = {}; YT.pop = null; if (all) { YT.url = ''; YT.id = ''; YT.share = ''; YT.meta = {}; } }
+/* 글 속에서 유튜브 영상 번호(11자)만 꺼낸다 — 공유 글에는 제목이 함께 온다 */
+function ytParse(t) {
+  var m = String(t || '').match(/(?:https?:\/\/)?(?:[a-z0-9-]+\.)*(?:youtube(?:-nocookie)?\.com|youtu\.be)\/[^\s<>"']*/i); if (!m) return '';
+  var u = m[0], r = /youtu\.be\/([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])/i.exec(u) || /[?&]v=([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])/.exec(u) || /\/(?:shorts|live|embed|v)\/([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])/i.exec(u);
+  return r ? r[1] : '';
+}
+function ytImg(v) { return '<img src="https://i.ytimg.com/vi/' + v + '/mqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer">'; }
+function ytDur(s) { s = Math.round(+s || 0); if (!s) return ''; var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? h + ':' + sg2(m) : m) + ':' + sg2(s % 60); }
+function ytAt(t) { var d = new Date(t); return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + sg2(d.getHours()) + ':' + sg2(d.getMinutes()); }
+function ytQn(x) { return x.q === 'audio' ? '소리만' : (x.h || x.q) + 'p'; }
+function ytMb(n) { n = (+n || 0) / 1048576; return n ? (n < 1 ? '1MB 미만' : n >= 1024 ? (n / 1024).toFixed(1) + 'GB' : Math.round(n) + 'MB') : ''; }
+function ytLink(x) { return x.nm && /^https:\/\/[a-z0-9-]+-my\.sharepoint\.com\/personal\/[^?#\s"'<>]+\/$/.test(YT.root) ? YT.root + encodeURIComponent(x.nm).replace(/'/g, '%27') + '?web=1' : ''; }
+function ytB(act, txt, cls, extra) { return '<button type="button" class="b' + (cls ? ' ' + cls : '') + '" data-yt="' + esc(act) + '"' + (extra || '') + '>' + txt + '</button>'; }
+
+/* ── 화면 ── */
+function ytPill() { return '<span class="pcst' + (YT.pc === 'on' ? '' : ' off') + '" id="ytPc" role="status"><i></i>PC ' + (YT.pc === 'on' ? '켜짐' : YT.pc ? '꺼짐' : '확인 중') + '</span>'; }
+function ytHint() {
+  if (YT.url && !YT.id) return '<p class="hp bad" role="alert">유튜브 영상 주소가 아니에요. 영상의 «공유»에서 복사한 주소를 넣어 주세요.</p>';
+  if (YT.pc === 'on' && !YT.able) return '<p class="hp">PC 지비스가 옛 판이에요. PC에서 지비스를 새 판으로 올리면 받을 수 있어요.</p>';
+  if (YT.pc === 'off') return '<p class="hp">지금은 PC가 꺼져 있어요. 주소를 넣어 두면 PC가 켜질 때 받아요.</p>';
+  return YT.url ? '' : '<p class="hp">유튜브 앱에서 «공유»를 누르고 «지비스»를 고르면 주소가 저절로 들어와요.</p>';
+}
+function ytPrev() {
+  if (!YT.id) return ''; var m = YT.meta[YT.id] || {};
+  if (m.no) return '<div class="cd"><p class="hp bad" style="margin:0" role="alert">영상을 찾지 못했어요. 지워졌거나 주소가 잘못됐을 수 있어요.</p></div>';
+  return '<div class="cd"><span class="th">' + ytImg(YT.id) + '</span><div class="tt">' + (m.t ? esc(m.t) : m.done ? '제목을 읽지 못한 영상' : '제목을 읽는 중…') + '</div>' + (m.c ? '<div class="ch">' + esc(m.c) + '</div>' : '')
+    + '<div class="q" role="group" aria-label="화질">' + YT_Q.map(function (q) { var on = q[0] === YT.q; return '<button type="button" class="' + (on ? 'on' : '') + '" aria-pressed="' + on + '" data-yt="q|' + q[0] + '">' + q[1] + '</button>'; }).join('') + '</div>'
+    + ytB('put', YT.busy.put ? '맡기는 중…' : YT.pc === 'off' ? 'PC가 켜지면 받기' : '받기', 'p', YT.busy.put ? ' disabled' : '') + '</div>';
+}
+/* 진행 글과 막대 — [글, 퍼센트(-1 막대 없음 · -2 끝을 모르는 단계는 오가는 막대), 그만둘 수 있나] */
+function ytStep(x) {
+  if (x.st === 'wait') return YT.pc !== 'on' ? ['PC가 켜지면 받아요', -1, 1] : !YT.able ? ['PC 지비스를 새 판으로 올리면 받아요', -1, 1] : [YT.L.some(function (y) { return y.st === 'run'; }) ? '앞의 영상이 끝나면 받아요' : 'PC에 맡기는 중', YT.L.some(function (y) { return y.st === 'run'; }) ? -1 : -2, 1];
+  if (x.s === 'up') return ['OneDrive에 올리는 중 · 몇 분 걸려요', -2, 0]; if (x.s === 'm') return ['영상과 소리를 합치는 중', -2, 1]; if (x.s === 'r') return ['다시 받는 중', -2, 1];
+  if (x.s === 'v' || x.s === 'a') return [(x.s === 'v' ? '영상' : '소리') + ' 받는 중 · ' + (x.p || 0) + '%', x.p || 0, 1]; return ['준비하는 중', -2, 1];
+}
+function ytItem(x) {
+  var run = x.st === 'wait' || x.st === 'run', t = run ? ytStep(x) : null, gone = !!YT.busy[x.id], ln = x.st === 'done' ? ytLink(x) : '', d = ytDur(x.d), meta = [ytQn(x), ytMb(x.sz), x.st === 'done' ? ytAt(x.at) : ''].filter(Boolean).join(' · ');
+  return '<div class="it' + (run ? '' : ' hasrm') + '" data-yid="' + esc(x.id) + '"><span class="th">' + ytImg(x.v) + (d ? '<em>' + d + '</em>' : '') + '</span><div><b>' + esc(x.t) + '</b><small>' + meta + '</small></div>'
+    + (run ? '<div class="pg' + (t[1] === -1 ? ' w' : '') + '"><span>' + t[0] + '</span>' + (t[1] === -1 ? '' : t[1] < 0 ? '<i class="un" role="progressbar" aria-label="진행 중"><u></u></i>' : '<i role="progressbar" aria-label="받은 정도" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + t[1] + '"><u style="width:' + t[1] + '%"></u></i>') + (t[2] ? ytB('cancel|' + x.id, '취소', 's', gone ? ' disabled' : ' aria-label="' + esc(x.t) + ' 받기 취소"') : '') + '</div>'
+      : '<button type="button" class="rm" data-yt="ask|' + esc(x.id) + '" aria-label="' + esc(x.t) + ' 지우기"' + (gone ? ' disabled' : '') + '>' + YT_RM + '</button>')
+    + (x.st === 'err' ? '<div class="er" role="alert">' + esc(x.msg || '받지 못했어요') + '</div><div class="ac">' + ytB('retry|' + x.id, '다시 받기', 's', gone ? ' disabled' : '') + '</div>' : '')
+    + (x.st === 'done' ? (x.late && Date.now() - x.at < 36e5 ? '<div class="nt">OneDrive에 아직 올라가는 중일 수 있어요. 안 열리면 몇 분 뒤 다시 눌러 주세요.</div>' : '') + '<div class="ac">' + (ln ? '<a class="b s go" href="' + esc(ln) + '" target="_blank" rel="noopener">OneDrive에서 열기</a>' : '<span class="nt" style="margin:0">PC의 학교 OneDrive «지비스폰 영상» 폴더에 있어요.</span>') + '</div>' : '') + '</div>';
+}
+function ytLists() {
+  if (!YT.L) return YT.err ? '<div class="sgst"><b>목록을 불러오지 못했어요</b>' + esc(YT.err) + '<br>' + ytB('load', '다시 불러오기') + '</div>' : '<div class="sgst" role="status">받은 영상을 불러오는 중…<div class="sgbar"><i></i></div></div>';
+  var on = YT.pc === 'on' && YT.able, G = [['받는 중', function (x) { return x.st === 'run' || (x.st === 'wait' && on); }], ['기다리는 중', function (x) { return x.st === 'wait' && !on; }], ['받지 못한 영상', function (x) { return x.st === 'err'; }], ['받은 영상', function (x) { return x.st === 'done'; }]], n = 0;
+  var h = G.map(function (g) { var a = YT.L.filter(g[1]); if (!a.length) return ''; if (g[0] === '받는 중') a = a.slice().sort(function (p, q) { return (p.st === 'run' ? 0 : 1) - (q.st === 'run' ? 0 : 1) || p.at - q.at; }); return '<h3' + (n++ ? ' class="n2"' : '') + '>' + g[0] + '<small>' + a.length + '개</small></h3>' + a.map(ytItem).join(''); }).join('');
+  return (h || '<div class="sgst"><b>아직 받은 영상이 없어요</b>주소를 넣고 «받기»를 누르면 여기에 쌓여요</div>') + '<p class="no">받은 영상은 학교 OneDrive에서 바로 재생하고, 거기서 폰에 저장할 수 있어요. 내가 만들었거나 이용을 허락받은 영상만 받아 주세요.</p>';
+}
+function viewYt() {
+  return '<div class="g2"><div><div class="cd"><label class="lb" for="ytU">영상 주소</label><div class="ad"><input id="ytU" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="유튜브 주소" value="' + esc(YT.url) + '"><button type="button" class="b" id="ytPB" data-yt="paste">' + (YT.url ? '비우기' : '붙여넣기') + '</button></div><div id="ytH">' + ytHint() + '</div></div><div id="ytP">' + ytPrev() + '</div></div><div id="ytL">' + ytLists() + '</div></div>';
+}
+function ytPopHtml() {
+  var p = YT.pop; if (!p || !ytHere()) return ''; var x = (YT.L || []).filter(function (y) { return y.id === p; })[0]; if (!x) return '';
+  var done = x.st === 'done';
+  return '<div class="sheetbg" data-yt="x"></div><div class="sheet sgs" role="alertdialog" aria-modal="true" aria-label="영상 지우기"><div class="sheeth"><b>' + (done ? '이 영상을 지울까요?' : '목록에서 지울까요?') + '</b><button type="button" class="x" data-yt="x" aria-label="닫기">' + lineIc('x') + '</button></div><p class="ytq"><b>' + esc(x.t) + '</b>'
+    + (done ? 'OneDrive에 있는 파일도 함께 지워요. ' + (YT.pc === 'on' ? '' : '파일은 PC가 켜지면 지워요. ') + '실수로 지우면 PC 휴지통에서 되살릴 수 있어요.' : '받지 못한 영상이라 지워지는 파일은 없어요.') + '</p><div class="ft"><span class="sp"></span><button type="button" class="bt" data-yt="x">그대로 두기</button><button type="button" class="bt p" data-yt="del|' + esc(x.id) + '">지우기</button></div></div>';
+}
+
+/* ── 바뀐 곳만 다시 그리기 ── */
+function ytSet(id, h) { var e = $(id); if (e) e.innerHTML = h; }
+function ytTop() { var b = $('ytPB'); if (b) b.textContent = YT.url ? '비우기' : '붙여넣기'; ytSet('ytH', ytHint()); ytSet('ytP', ytPrev()); }
+function ytSig() { return JSON.stringify([YT.pc, YT.able, YT.err, YT.root, YT.busy, (YT.L || []).map(function (x) { return [x.id, x.st, x.t, x.nm, x.msg, x.late, x.st === 'run' ? Math.min(0, ytStep(x)[1]) + (x.s === 'up' ? 'u' : '') : '']; })]); }
+function ytShow() {
+  if (!ytHere()) return; var s = ytSig(), pc = YT.pc + YT.able;
+  if (s !== YT.sig) { YT.sig = s; ytSet('ytL', ytLists()); if (YT.pop && !ytPopHtml()) { YT.pop = null; draw(); return; } }
+  else YT.L && YT.L.forEach(function (x) { if (x.st !== 'run') return; var e = document.querySelector('[data-yid="' + x.id + '"] .pg'), t = ytStep(x); if (!e) return; e.querySelector('span').textContent = t[0]; var i = e.querySelector('i'); if (i && t[1] >= 0) { i.setAttribute('aria-valuenow', t[1]); i.firstChild.style.width = t[1] + '%'; } });
+  if (pc !== YT.pcs) { YT.pcs = pc; var p = $('ytPc'); if (p) p.outerHTML = ytPill(); ytTop(); }
+}
+
+/* ── 허브 ── */
+function ytTake(j) { YT.L = j.L || []; YT.root = String(j.root || ''); YT.pc = j.pc && j.now - j.pc.at < 110000 ? 'on' : 'off'; YT.able = YT.pc !== 'on' || !!j.able; YT.err = ''; }
+function ytAsk(act, b, quiet) {
+  var g = YT.gen;
+  return hubPost('yt', Object.assign({ act: act }, b || {}), 40000).then(function (j) {
+    if (g !== YT.gen) return null; if (j && j.ok) { ytTake(j); return j; }
+    throw new Error(j && /알 수 없는 op/.test(j.msg || '') ? '허브가 아직 옛 판이에요. 허브를 새 판으로 올린 뒤 쓸 수 있어요' : (j && j.msg) || '하지 못했어요');
+  }).catch(function (e) { if (g !== YT.gen) return null; var t = /abort|Failed to fetch|NetworkError|Load failed/i.test(String(e && e.message)) ? '인터넷 연결을 확인해 주세요' : sgMsg(null, e); if (quiet) YT.err = t; else toast(t); return null; });
+}
+function ytTick(ms) { clearTimeout(YT.tm); YT.tm = setTimeout(ytPoll, ms); }
+function ytPoll() {
+  if (!ytHere() || document.hidden) { YT.tm = 0; return; }
+  ytAsk('list', null, true).then(function (j) { if (!ytHere()) return; ytShow(); var L = YT.L || [], act = L.some(function (x) { return x.st === 'run' || (x.st === 'wait' && YT.pc === 'on'); }); ytTick(!j ? 30000 : act ? 4000 : 20000); });
+}
+document.addEventListener('visibilitychange', function () { if (!document.hidden && ytHere()) ytTick(200); });
+/* 제목·채널 — 유튜브의 공개 창구(열쇠 없음). 못 읽어도 받기는 된다 */
+function ytMeta(id) {
+  if (!id || (YT.meta[id] && !YT.meta[id].again)) return; var m = YT.meta[id] = {};
+  fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + id), { credentials: 'omit', referrerPolicy: 'no-referrer' }).then(function (r) {
+    if (r.status === 400 || r.status === 404) { m.no = 1; return null; } return r.ok ? r.json() : null;
+  }).then(function (j) { if (j) { m.t = String(j.title || '').slice(0, 100); m.c = String(j.author_name || '').slice(0, 40); } }).catch(function () { m.again = 1; }).then(function () { m.done = 1; if (ytHere() && YT.id === id) ytSet('ytP', ytPrev()); });
+}
+function ytUrl(t, into) { var id = ytParse(t); YT.url = id && into ? 'https://youtu.be/' + id : String(t || '').trim().slice(0, 500); YT.id = id; ytMeta(id); }
+
+/* ── 누르기 ── */
+function ytDo(a) {
+  var k = a.split('|')[0], v = a.slice(k.length + 1), one = function (act, msg) { if (YT.busy[v]) return; YT.busy[v] = 1; ytShow(); ytAsk(act, { id: v }).then(function (j) { delete YT.busy[v]; if (j && msg) toast(msg); ytShow(); ytTick(j ? 1500 : 6000); }); };
+  if (k === 'q') { YT.q = v; LS.set('ytq', v); ytSet('ytP', ytPrev()); return; }
+  if (k === 'load') { YT.err = ''; YT.sig = ''; ytSet('ytL', ytLists()); ytTick(10); return; }
+  if (k === 'x') { YT.pop = null; draw(); return; } if (k === 'ask') { YT.pop = v; draw(); return; }
+  if (k === 'cancel') return one('cancel', '받기를 그만뒀어요'); if (k === 'retry') return one('retry', ''); if (k === 'del') { YT.pop = null; draw(); return one('del', '지웠어요'); }
+  if (k === 'paste') {
+    var put = function (t) { ytUrl(t, true); var e = $('ytU'); if (e) e.value = YT.url; ytTop(); }, no = function () { toast('주소 칸을 길게 눌러 붙여 넣어 주세요'); var e = $('ytU'); if (e) e.focus(); };
+    if (YT.url) { put(''); return; } if (!navigator.clipboard || !navigator.clipboard.readText) { no(); return; }
+    navigator.clipboard.readText().then(function (t) { if (!ytHere()) return; if (!String(t || '').trim()) { toast('복사해 둔 주소가 없어요'); return; } if (!ytParse(t)) { toast('복사해 둔 글에 유튜브 주소가 없어요'); return; } put(t); }, no); return;
+  }
+  if (k === 'put') {
+    if (YT.busy.put || !YT.id) return; var id = YT.id, m = YT.meta[id] || {}; YT.busy.put = 1; ytSet('ytP', ytPrev());
+    ytAsk('put', { v: id, q: YT.q, t: m.t || '', c: m.c || '' }).then(function (j) {
+      delete YT.busy.put; if (!ytHere()) return; if (!j) { ytSet('ytP', ytPrev()); return; }
+      toast(j.dup === 'done' ? '이미 받은 영상이에요. 아래 목록에 있어요' : j.dup ? '이미 맡긴 영상이에요' : YT.pc === 'on' ? 'PC에 맡겼어요' : '맡겨 뒀어요. PC가 켜지면 받아요');
+      if (YT.id === id) { ytUrl('', true); var e = $('ytU'); if (e) { e.value = ''; e.blur(); } } ytTop(); ytShow(); ytTick(2500);
+    });
+  }
+}
+function ytWire() {
+  if (!ytHere()) return; YT.sig = ytSig(); YT.pcs = YT.pc + YT.able; var e = $('ytU');
+  if (e) { var on = function (ev) { if (ev && ev.isComposing) return; var was = YT.id; ytUrl(e.value); if (was !== YT.id || !YT.id) ytTop(); }; e.addEventListener('input', on); e.addEventListener('compositionend', on); e.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' && YT.id) { e.blur(); ytDo('put'); } }); }
+  if (!YT.tm) ytTick(YT.L ? 300 : 10);
+}
+document.addEventListener('click', function (ev) { if (!ytHere()) return; var b = ev.target.closest && ev.target.closest('[data-yt]'); if (b && !b.disabled) ytDo(b.dataset.yt); });
+document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && ytHere() && YT.pop) ytDo('x'); });
+
+/* ── 유튜브 앱 «공유» → 지비스 ── 주소창에 남기지 않고, 잠금이 풀린 뒤에 연다 */
+function ytFromLink(href) {
+  var u; try { u = new URL(href); } catch (e) { return false; } if (u.origin !== location.origin) return false;
+  var t = ['url', 'text', 'title'].map(function (k) { return u.searchParams.get(k) || ''; }).join(' ').trim(); if (!t) return false; YT.share = t.slice(0, 1000); return true;
+}
+function ytShareGo() { if (!YT.share || !HUB.key || LOCK.flow || VIEW === 'pair') return; var t = YT.share; YT.share = ''; YT.pop = null; ytUrl(t, true); if (!YT.id) toast('공유한 글에 유튜브 주소가 없어요'); if (VIEW === 'yt') draw(); else go('yt'); }
+function ytStart() {
+  if (/[?&](url|text|title)=/.test(location.search)) { ytFromLink(location.href); try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { /* */ } }
+  if ('launchQueue' in window) { var re = false, t0 = Date.now(); try { re = performance.getEntriesByType('navigation')[0].type === 'reload'; } catch (e) { /* */ }
+    window.launchQueue.setConsumer(function (p) { if (!p || !p.targetURL || (re && Date.now() - t0 < 3000)) return; if (ytFromLink(p.targetURL)) ytShareGo(); }); }      // 켜 둔 앱에 공유하면 새로고침 없이 — 쓰던 글이 남는다
 }
 
 /* ── 주간업무 ────────────────────────────────────────── */
@@ -5322,6 +5551,7 @@ function FEEDURL() {
 
 /* ── 업데이트 내역 ── */
 var CHANGES = [
+  { v: '2.26.0', items: ['«유튜브 받기»가 들어왔어요. 주소를 넣으면 PC 지비스가 받아 학교 OneDrive에 넣고, 폰에서 바로 열 수 있어요(더보기 › 유튜브)', '유튜브 앱에서 «공유»를 누르고 «지비스»를 고르면 주소가 저절로 들어와요. 안 보이면 하루쯤 뒤에 다시 보거나 앱을 지웠다 다시 설치해 주세요', '누가기록에 제목이 아니라 적어 둔 내용이 보여요. 상담 기록은 노션 본문을 읽어 와요', '종합의견 «학생 특성»이 상·중·하로 나뉘고, 몇 개씩 골랐는지 보여요'] },
   { v: '2.25.0', items: ['«생활기록부»가 들어왔어요. 누가기록·종합의견·과세특·자율·동아리·진로를 폰에서 보고 고치고 저장할 수 있어요', '«+ 누가기록 쓰기»에 날짜와 내용을 적으면 생기부 문장으로 바꿔 줘요(PC 지비스가 켜져 있을 때 써요)', '폴드를 펼치면 왼쪽에 명렬이 나와 학생을 바꿔 가며 쓸 수 있어요. 나이스에 넣기는 지금처럼 PC에서 해요'] },
   { v: '2.24.0', items: ['출결에서 «미인정» 을 고르면 결석·지각·조퇴·결과를 고를 수 있어요 — 미인정은 시트에 올라가지 않고 앱에만 남고, PC 지비스에도 보여요', '월 집계에서 미인정지각이 «정지각» 으로 나오던 것을 고쳤어요'] },
   { v: '2.23.0', items: ['맨 위 «지비스» 옆에 판 번호가 보여요', '설정 왼쪽 고리 아이콘으로 PC 허브 연결 상태를 알려 줘요 — 초록 점은 연결됨, 주황 점은 자료를 못 받음, 회색은 연결 안 됨'] },
@@ -5685,10 +5915,10 @@ function nmWire() {
    · 놓는 법(navMove): 칸 → 칸 = 그 자리에 끼워 넣기 / 더보기 → 칸 = 그 칸의 것과 맞바꿈 / 칸 → 더보기 타일 = 맞바꿈.
    · 순서는 허브의 작은 값('nav')에 올라가 다른 폰·PC 와 같아진다. */
 var NAVITEMS = {
-  home: ['홈', 'home'], tt: ['시간표', 'book'], att: ['출결', 'att'], nm: ['이름', 'face'], sg: ['생활기록부', 'sg'], rec: ['학생기록', 'rec'], meal: ['급식', 'meal'],
+  home: ['홈', 'home'], tt: ['시간표', 'book'], att: ['출결', 'att'], nm: ['이름', 'face'], sg: ['생활기록부', 'sg'], yt: ['유튜브', 'yt'], rec: ['학생기록', 'rec'], meal: ['급식', 'meal'],
   ac: ['학사일정', 'cal'], work: ['주간업무', 'work'], sms: ['문자 문구', 'sms'], link: ['바로가기', 'link'], set: ['설정', 'gear']
 };
-var NAVALL = ['home', 'tt', 'att', 'sg', 'nm', 'rec', 'meal', 'ac', 'work', 'sms', 'link', 'set'];
+var NAVALL = ['home', 'tt', 'att', 'sg', 'yt', 'nm', 'rec', 'meal', 'ac', 'work', 'sms', 'link', 'set'];
 var NAVDEF = ['home', 'tt', 'att', 'sg'];
 var NAVS = { slots: NAVDEF.slice(), sheet: false, edit: null, lp: 0, lpHit: false };
 function navValid(a) {
@@ -6011,7 +6241,7 @@ window.addEventListener('popstate', function (e) {
 
 var TITLES = {
   home: '지비스', tt: '시간표', meal: '급식', ac: '학사일정',
-  work: '주간업무', att: '출결', sms: '문자 문구', link: '바로가기', set: '설정', me: '내 이름', nm: '이름 외우기', rec: '학생기록', sg: '생활기록부', sgnew: '누가기록 쓰기'
+  work: '주간업무', att: '출결', sms: '문자 문구', link: '바로가기', set: '설정', me: '내 이름', nm: '이름 외우기', rec: '학생기록', sg: '생활기록부', sgnew: '누가기록 쓰기', yt: '유튜브 받기'
 };
 function draw() {
   if (typeof recKeep === 'function') recKeep();           // 학생기록을 적던 글이 다시 그리기에 지워지지 않게
@@ -6024,8 +6254,8 @@ function draw() {
   }
   if (VIEW === 'pair') { jdDestroy(); APP.innerHTML = viewPair(); pairWire(); return; }
   var body;
-  var _sg = sgHere(), _cr = _sg ? sgCaret() : null;       // 생활기록부 — 쓰던 칸의 커서를 지킨다
-  if (LOADING && !D && VIEW !== 'nm' && !_sg) body = '<div class="spin">불러오는 중…</div>';
+  var _sg = sgHere(), _yt = ytHere(), _cr = _sg ? sgCaret() : null;       // 생활기록부 — 쓰던 칸의 커서를 지킨다
+  if (LOADING && !D && VIEW !== 'nm' && !_sg && !_yt) body = '<div class="spin">불러오는 중…</div>';
   else if (VIEW === 'home') body = viewHome();
   else if (VIEW === 'tt') body = viewTT();
   else if (VIEW === 'meal') body = viewMeal();
@@ -6039,6 +6269,7 @@ function draw() {
   else if (VIEW === 'rec') body = viewRec();
   else if (VIEW === 'sg') body = viewSg();
   else if (VIEW === 'sgnew') body = viewSgNew();
+  else if (VIEW === 'yt') body = viewYt();
   else if (VIEW === 'set') body = viewSet();
   else body = viewHome();
 
@@ -6046,9 +6277,9 @@ function draw() {
     + (VIEW === 'home' ? '' : (HI > 0 ? '<button type="button" class="back" data-nav="back" aria-label="뒤로 가기">' + lineIc('prev') + '</button>' : '<button type="button" class="back" data-go="home" aria-label="홈">' + lineIc('prev') + '</button>'))
     + (VIEW === 'home' ? '<img class="logo" src="logo-256.png" alt="">' : '')
     + '<h1' + (VIEW === 'home' ? ' class="hm"' : '') + '>' + esc(TITLES[VIEW] || '지비스') + '</h1>'
-    + (VIEW === 'home' ? '<span class="vpill">v' + esc(VERSION) + '</span><span class="tsp"></span>' + hubHeadIc() + '<button type="button" class="act" data-go="set">설정</button>' : '') + (_sg ? sgPill() : '')
-    + '</header><main class="wrap' + (VIEW === 'att' ? ' attw' : _sg ? ' sgp' : '') + '">' + ((VIEW === 'tt' && TT_MODE === 'jd') ? '' : whatsNewHtml()) + body + '</main>' + (_sg ? sgBarHtml() : '') + navHtml() + navSheetHtml() + nedHtml() + evViewHtml() + (_sg ? sgPopHtml() : '');
-  wire(); if (_sg) sgWire(_cr);
+    + (VIEW === 'home' ? '<span class="vpill">v' + esc(VERSION) + '</span><span class="tsp"></span>' + hubHeadIc() + '<button type="button" class="act" data-go="set">설정</button>' : '') + (_sg ? sgPill() : _yt ? ytPill() : '')
+    + '</header><main class="wrap' + (VIEW === 'att' ? ' attw' : _sg ? ' sgp' : _yt ? ' yt' : '') + '">' + ((VIEW === 'tt' && TT_MODE === 'jd') ? '' : whatsNewHtml()) + body + '</main>' + (_sg ? sgBarHtml() : '') + navHtml() + navSheetHtml() + nedHtml() + evViewHtml() + (_sg ? sgPopHtml() : _yt ? ytPopHtml() : '');
+  wire(); if (_sg) sgWire(_cr); if (_yt) ytWire();
   attColsFix();          // 넓은 화면에서 출결을 두 칸으로
   jdSync();
 }
@@ -6308,11 +6539,12 @@ function redrawKeep(q) {
 /* ══ 시작 ═══════════════════════════════════════════════ */
 (function () {
   var fromHash = pairFromHash();
+  ytStart();                                                         // 유튜브 앱에서 «공유» 로 열었을 때
   if (fromHash || !HUB.key) { VIEW = 'pair'; draw(); return; }      // 연결 링크로 열었거나 아직 연결 전
   var c = LS.get('cache', '');
   if (c) { try { D = JSON.parse(c); } catch (e) { /* */ } }          // 먼저 지난 것을 — 단, 잠금이 풀린 뒤에만 보인다
   VIEW = 'home'; histReset();
-  if (!lockStart()) { draw(); load(); kvPull(); }
+  if (!lockStart()) { draw(); load(); kvPull(); ytShareGo(); }
   /* 앱을 다시 앞으로 꺼낼 때 자료도 같이 새로 받는다 (잠겨 있으면 풀린 뒤에) */
   document.addEventListener('visibilitychange', function () {
     if (!document.hidden && HUB.key && !LOADING && !LOCK.flow) load();
